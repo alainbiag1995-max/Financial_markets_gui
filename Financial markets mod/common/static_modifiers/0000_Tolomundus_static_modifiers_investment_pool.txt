@@ -1,0 +1,1201 @@
+﻿Investor_confidence_impact_on_investment_1_5 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+	# v0.8: dynamic through add_modifier.multiplier.
+	# Base values are 1. The exact monthly value is injected as the modifier multiplier.
+	# Example: multiplier = 0.88 -> +88% investment pool efficiency.
+	state_shopkeepers_investment_pool_efficiency_mult = 0.015
+	state_bureaucrats_investment_pool_efficiency_mult = 0.015
+	state_capitalists_investment_pool_efficiency_mult = 0.015
+	state_farmers_investment_pool_efficiency_mult = 0.015
+	state_clergymen_investment_pool_efficiency_mult = 0.015
+	state_aristocrats_investment_pool_efficiency_mult = 0.015
+}
+
+
+Investor_confidence_impact_on_investment_2_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.0250
+    state_bureaucrats_investment_pool_efficiency_mult = 0.0250
+    state_capitalists_investment_pool_efficiency_mult = 0.0250
+    state_farmers_investment_pool_efficiency_mult = 0.0250
+    state_clergymen_investment_pool_efficiency_mult = 0.0250
+    state_aristocrats_investment_pool_efficiency_mult = 0.0250
+}
+
+
+Investor_confidence_impact_on_investment_3_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.0350
+    state_bureaucrats_investment_pool_efficiency_mult = 0.0350
+    state_capitalists_investment_pool_efficiency_mult = 0.0350
+    state_farmers_investment_pool_efficiency_mult = 0.0350
+    state_clergymen_investment_pool_efficiency_mult = 0.0350
+    state_aristocrats_investment_pool_efficiency_mult = 0.0350
+}
+
+
+Investor_confidence_impact_on_investment_4_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.0450
+    state_bureaucrats_investment_pool_efficiency_mult = 0.0450
+    state_capitalists_investment_pool_efficiency_mult = 0.0450
+    state_farmers_investment_pool_efficiency_mult = 0.0450
+    state_clergymen_investment_pool_efficiency_mult = 0.0450
+    state_aristocrats_investment_pool_efficiency_mult = 0.0450
+}
+
+
+Investor_confidence_impact_on_investment_5_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.0550
+    state_bureaucrats_investment_pool_efficiency_mult = 0.0550
+    state_capitalists_investment_pool_efficiency_mult = 0.0550
+    state_farmers_investment_pool_efficiency_mult = 0.0550
+    state_clergymen_investment_pool_efficiency_mult = 0.0550
+    state_aristocrats_investment_pool_efficiency_mult = 0.0550
+}
+
+
+Investor_confidence_impact_on_investment_6_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.0650
+    state_bureaucrats_investment_pool_efficiency_mult = 0.0650
+    state_capitalists_investment_pool_efficiency_mult = 0.0650
+    state_farmers_investment_pool_efficiency_mult = 0.0650
+    state_clergymen_investment_pool_efficiency_mult = 0.0650
+    state_aristocrats_investment_pool_efficiency_mult = 0.0650
+}
+
+
+Investor_confidence_impact_on_investment_7_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.0750
+    state_bureaucrats_investment_pool_efficiency_mult = 0.0750
+    state_capitalists_investment_pool_efficiency_mult = 0.0750
+    state_farmers_investment_pool_efficiency_mult = 0.0750
+    state_clergymen_investment_pool_efficiency_mult = 0.0750
+    state_aristocrats_investment_pool_efficiency_mult = 0.0750
+}
+
+
+Investor_confidence_impact_on_investment_8_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.0850
+    state_bureaucrats_investment_pool_efficiency_mult = 0.0850
+    state_capitalists_investment_pool_efficiency_mult = 0.0850
+    state_farmers_investment_pool_efficiency_mult = 0.0850
+    state_clergymen_investment_pool_efficiency_mult = 0.0850
+    state_aristocrats_investment_pool_efficiency_mult = 0.0850
+}
+
+
+Investor_confidence_impact_on_investment_9_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.0950
+    state_bureaucrats_investment_pool_efficiency_mult = 0.0950
+    state_capitalists_investment_pool_efficiency_mult = 0.0950
+    state_farmers_investment_pool_efficiency_mult = 0.0950
+    state_clergymen_investment_pool_efficiency_mult = 0.0950
+    state_aristocrats_investment_pool_efficiency_mult = 0.0950
+}
+
+
+Investor_confidence_impact_on_investment_10_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.105
+    state_bureaucrats_investment_pool_efficiency_mult = 0.105
+    state_capitalists_investment_pool_efficiency_mult = 0.105
+    state_farmers_investment_pool_efficiency_mult = 0.105
+    state_clergymen_investment_pool_efficiency_mult = 0.105
+    state_aristocrats_investment_pool_efficiency_mult = 0.105
+}
+
+
+Investor_confidence_impact_on_investment_11_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.115
+    state_bureaucrats_investment_pool_efficiency_mult = 0.115
+    state_capitalists_investment_pool_efficiency_mult = 0.115
+    state_farmers_investment_pool_efficiency_mult = 0.115
+    state_clergymen_investment_pool_efficiency_mult = 0.115
+    state_aristocrats_investment_pool_efficiency_mult = 0.115
+}
+
+
+Investor_confidence_impact_on_investment_12_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.125
+    state_bureaucrats_investment_pool_efficiency_mult = 0.125
+    state_capitalists_investment_pool_efficiency_mult = 0.125
+    state_farmers_investment_pool_efficiency_mult = 0.125
+    state_clergymen_investment_pool_efficiency_mult = 0.125
+    state_aristocrats_investment_pool_efficiency_mult = 0.125
+}
+
+
+Investor_confidence_impact_on_investment_13_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.135
+    state_bureaucrats_investment_pool_efficiency_mult = 0.135
+    state_capitalists_investment_pool_efficiency_mult = 0.135
+    state_farmers_investment_pool_efficiency_mult = 0.135
+    state_clergymen_investment_pool_efficiency_mult = 0.135
+    state_aristocrats_investment_pool_efficiency_mult = 0.135
+}
+
+
+Investor_confidence_impact_on_investment_14_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.145
+    state_bureaucrats_investment_pool_efficiency_mult = 0.145
+    state_capitalists_investment_pool_efficiency_mult = 0.145
+    state_farmers_investment_pool_efficiency_mult = 0.145
+    state_clergymen_investment_pool_efficiency_mult = 0.145
+    state_aristocrats_investment_pool_efficiency_mult = 0.145
+}
+
+
+Investor_confidence_impact_on_investment_15_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.155
+    state_bureaucrats_investment_pool_efficiency_mult = 0.155
+    state_capitalists_investment_pool_efficiency_mult = 0.155
+    state_farmers_investment_pool_efficiency_mult = 0.155
+    state_clergymen_investment_pool_efficiency_mult = 0.155
+    state_aristocrats_investment_pool_efficiency_mult = 0.155
+}
+
+
+Investor_confidence_impact_on_investment_16_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.165
+    state_bureaucrats_investment_pool_efficiency_mult = 0.165
+    state_capitalists_investment_pool_efficiency_mult = 0.165
+    state_farmers_investment_pool_efficiency_mult = 0.165
+    state_clergymen_investment_pool_efficiency_mult = 0.165
+    state_aristocrats_investment_pool_efficiency_mult = 0.165
+}
+
+
+Investor_confidence_impact_on_investment_17_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.175
+    state_bureaucrats_investment_pool_efficiency_mult = 0.175
+    state_capitalists_investment_pool_efficiency_mult = 0.175
+    state_farmers_investment_pool_efficiency_mult = 0.175
+    state_clergymen_investment_pool_efficiency_mult = 0.175
+    state_aristocrats_investment_pool_efficiency_mult = 0.175
+}
+
+
+Investor_confidence_impact_on_investment_18_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.185
+    state_bureaucrats_investment_pool_efficiency_mult = 0.185
+    state_capitalists_investment_pool_efficiency_mult = 0.185
+    state_farmers_investment_pool_efficiency_mult = 0.185
+    state_clergymen_investment_pool_efficiency_mult = 0.185
+    state_aristocrats_investment_pool_efficiency_mult = 0.185
+}
+
+
+Investor_confidence_impact_on_investment_19_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.195
+    state_bureaucrats_investment_pool_efficiency_mult = 0.195
+    state_capitalists_investment_pool_efficiency_mult = 0.195
+    state_farmers_investment_pool_efficiency_mult = 0.195
+    state_clergymen_investment_pool_efficiency_mult = 0.195
+    state_aristocrats_investment_pool_efficiency_mult = 0.195
+}
+
+
+Investor_confidence_impact_on_investment_20_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.205
+    state_bureaucrats_investment_pool_efficiency_mult = 0.205
+    state_capitalists_investment_pool_efficiency_mult = 0.205
+    state_farmers_investment_pool_efficiency_mult = 0.205
+    state_clergymen_investment_pool_efficiency_mult = 0.205
+    state_aristocrats_investment_pool_efficiency_mult = 0.205
+}
+
+
+Investor_confidence_impact_on_investment_21_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.215
+    state_bureaucrats_investment_pool_efficiency_mult = 0.215
+    state_capitalists_investment_pool_efficiency_mult = 0.215
+    state_farmers_investment_pool_efficiency_mult = 0.215
+    state_clergymen_investment_pool_efficiency_mult = 0.215
+    state_aristocrats_investment_pool_efficiency_mult = 0.215
+}
+
+
+Investor_confidence_impact_on_investment_22_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.225
+    state_bureaucrats_investment_pool_efficiency_mult = 0.225
+    state_capitalists_investment_pool_efficiency_mult = 0.225
+    state_farmers_investment_pool_efficiency_mult = 0.225
+    state_clergymen_investment_pool_efficiency_mult = 0.225
+    state_aristocrats_investment_pool_efficiency_mult = 0.225
+}
+
+
+Investor_confidence_impact_on_investment_23_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.235
+    state_bureaucrats_investment_pool_efficiency_mult = 0.235
+    state_capitalists_investment_pool_efficiency_mult = 0.235
+    state_farmers_investment_pool_efficiency_mult = 0.235
+    state_clergymen_investment_pool_efficiency_mult = 0.235
+    state_aristocrats_investment_pool_efficiency_mult = 0.235
+}
+
+
+Investor_confidence_impact_on_investment_24_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.245
+    state_bureaucrats_investment_pool_efficiency_mult = 0.245
+    state_capitalists_investment_pool_efficiency_mult = 0.245
+    state_farmers_investment_pool_efficiency_mult = 0.245
+    state_clergymen_investment_pool_efficiency_mult = 0.245
+    state_aristocrats_investment_pool_efficiency_mult = 0.245
+}
+
+
+Investor_confidence_impact_on_investment_25_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.255
+    state_bureaucrats_investment_pool_efficiency_mult = 0.255
+    state_capitalists_investment_pool_efficiency_mult = 0.255
+    state_farmers_investment_pool_efficiency_mult = 0.255
+    state_clergymen_investment_pool_efficiency_mult = 0.255
+    state_aristocrats_investment_pool_efficiency_mult = 0.255
+}
+
+
+Investor_confidence_impact_on_investment_26_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.265
+    state_bureaucrats_investment_pool_efficiency_mult = 0.265
+    state_capitalists_investment_pool_efficiency_mult = 0.265
+    state_farmers_investment_pool_efficiency_mult = 0.265
+    state_clergymen_investment_pool_efficiency_mult = 0.265
+    state_aristocrats_investment_pool_efficiency_mult = 0.265
+}
+
+
+Investor_confidence_impact_on_investment_27_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.275
+    state_bureaucrats_investment_pool_efficiency_mult = 0.275
+    state_capitalists_investment_pool_efficiency_mult = 0.275
+    state_farmers_investment_pool_efficiency_mult = 0.275
+    state_clergymen_investment_pool_efficiency_mult = 0.275
+    state_aristocrats_investment_pool_efficiency_mult = 0.275
+}
+
+
+Investor_confidence_impact_on_investment_28_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.285
+    state_bureaucrats_investment_pool_efficiency_mult = 0.285
+    state_capitalists_investment_pool_efficiency_mult = 0.285
+    state_farmers_investment_pool_efficiency_mult = 0.285
+    state_clergymen_investment_pool_efficiency_mult = 0.285
+    state_aristocrats_investment_pool_efficiency_mult = 0.285
+}
+
+
+Investor_confidence_impact_on_investment_29_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.295
+    state_bureaucrats_investment_pool_efficiency_mult = 0.295
+    state_capitalists_investment_pool_efficiency_mult = 0.295
+    state_farmers_investment_pool_efficiency_mult = 0.295
+    state_clergymen_investment_pool_efficiency_mult = 0.295
+    state_aristocrats_investment_pool_efficiency_mult = 0.295
+}
+
+
+Investor_confidence_impact_on_investment_30_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.305
+    state_bureaucrats_investment_pool_efficiency_mult = 0.305
+    state_capitalists_investment_pool_efficiency_mult = 0.305
+    state_farmers_investment_pool_efficiency_mult = 0.305
+    state_clergymen_investment_pool_efficiency_mult = 0.305
+    state_aristocrats_investment_pool_efficiency_mult = 0.305
+}
+
+
+Investor_confidence_impact_on_investment_31_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.315
+    state_bureaucrats_investment_pool_efficiency_mult = 0.315
+    state_capitalists_investment_pool_efficiency_mult = 0.315
+    state_farmers_investment_pool_efficiency_mult = 0.315
+    state_clergymen_investment_pool_efficiency_mult = 0.315
+    state_aristocrats_investment_pool_efficiency_mult = 0.315
+}
+
+
+Investor_confidence_impact_on_investment_32_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.325
+    state_bureaucrats_investment_pool_efficiency_mult = 0.325
+    state_capitalists_investment_pool_efficiency_mult = 0.325
+    state_farmers_investment_pool_efficiency_mult = 0.325
+    state_clergymen_investment_pool_efficiency_mult = 0.325
+    state_aristocrats_investment_pool_efficiency_mult = 0.325
+}
+
+
+Investor_confidence_impact_on_investment_33_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.335
+    state_bureaucrats_investment_pool_efficiency_mult = 0.335
+    state_capitalists_investment_pool_efficiency_mult = 0.335
+    state_farmers_investment_pool_efficiency_mult = 0.335
+    state_clergymen_investment_pool_efficiency_mult = 0.335
+    state_aristocrats_investment_pool_efficiency_mult = 0.335
+}
+
+
+Investor_confidence_impact_on_investment_34_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.345
+    state_bureaucrats_investment_pool_efficiency_mult = 0.345
+    state_capitalists_investment_pool_efficiency_mult = 0.345
+    state_farmers_investment_pool_efficiency_mult = 0.345
+    state_clergymen_investment_pool_efficiency_mult = 0.345
+    state_aristocrats_investment_pool_efficiency_mult = 0.345
+}
+
+
+Investor_confidence_impact_on_investment_35_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.355
+    state_bureaucrats_investment_pool_efficiency_mult = 0.355
+    state_capitalists_investment_pool_efficiency_mult = 0.355
+    state_farmers_investment_pool_efficiency_mult = 0.355
+    state_clergymen_investment_pool_efficiency_mult = 0.355
+    state_aristocrats_investment_pool_efficiency_mult = 0.355
+}
+
+
+Investor_confidence_impact_on_investment_36_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.365
+    state_bureaucrats_investment_pool_efficiency_mult = 0.365
+    state_capitalists_investment_pool_efficiency_mult = 0.365
+    state_farmers_investment_pool_efficiency_mult = 0.365
+    state_clergymen_investment_pool_efficiency_mult = 0.365
+    state_aristocrats_investment_pool_efficiency_mult = 0.365
+}
+
+
+Investor_confidence_impact_on_investment_37_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.375
+    state_bureaucrats_investment_pool_efficiency_mult = 0.375
+    state_capitalists_investment_pool_efficiency_mult = 0.375
+    state_farmers_investment_pool_efficiency_mult = 0.375
+    state_clergymen_investment_pool_efficiency_mult = 0.375
+    state_aristocrats_investment_pool_efficiency_mult = 0.375
+}
+
+
+Investor_confidence_impact_on_investment_38_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.385
+    state_bureaucrats_investment_pool_efficiency_mult = 0.385
+    state_capitalists_investment_pool_efficiency_mult = 0.385
+    state_farmers_investment_pool_efficiency_mult = 0.385
+    state_clergymen_investment_pool_efficiency_mult = 0.385
+    state_aristocrats_investment_pool_efficiency_mult = 0.385
+}
+
+
+Investor_confidence_impact_on_investment_39_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.395
+    state_bureaucrats_investment_pool_efficiency_mult = 0.395
+    state_capitalists_investment_pool_efficiency_mult = 0.395
+    state_farmers_investment_pool_efficiency_mult = 0.395
+    state_clergymen_investment_pool_efficiency_mult = 0.395
+    state_aristocrats_investment_pool_efficiency_mult = 0.395
+}
+
+
+Investor_confidence_impact_on_investment_40_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.405
+    state_bureaucrats_investment_pool_efficiency_mult = 0.405
+    state_capitalists_investment_pool_efficiency_mult = 0.405
+    state_farmers_investment_pool_efficiency_mult = 0.405
+    state_clergymen_investment_pool_efficiency_mult = 0.405
+    state_aristocrats_investment_pool_efficiency_mult = 0.405
+}
+
+
+Investor_confidence_impact_on_investment_41_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.415
+    state_bureaucrats_investment_pool_efficiency_mult = 0.415
+    state_capitalists_investment_pool_efficiency_mult = 0.415
+    state_farmers_investment_pool_efficiency_mult = 0.415
+    state_clergymen_investment_pool_efficiency_mult = 0.415
+    state_aristocrats_investment_pool_efficiency_mult = 0.415
+}
+
+
+Investor_confidence_impact_on_investment_42_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.425
+    state_bureaucrats_investment_pool_efficiency_mult = 0.425
+    state_capitalists_investment_pool_efficiency_mult = 0.425
+    state_farmers_investment_pool_efficiency_mult = 0.425
+    state_clergymen_investment_pool_efficiency_mult = 0.425
+    state_aristocrats_investment_pool_efficiency_mult = 0.425
+}
+
+
+Investor_confidence_impact_on_investment_43_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.435
+    state_bureaucrats_investment_pool_efficiency_mult = 0.435
+    state_capitalists_investment_pool_efficiency_mult = 0.435
+    state_farmers_investment_pool_efficiency_mult = 0.435
+    state_clergymen_investment_pool_efficiency_mult = 0.435
+    state_aristocrats_investment_pool_efficiency_mult = 0.435
+}
+
+
+Investor_confidence_impact_on_investment_44_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.445
+    state_bureaucrats_investment_pool_efficiency_mult = 0.445
+    state_capitalists_investment_pool_efficiency_mult = 0.445
+    state_farmers_investment_pool_efficiency_mult = 0.445
+    state_clergymen_investment_pool_efficiency_mult = 0.445
+    state_aristocrats_investment_pool_efficiency_mult = 0.445
+}
+
+
+Investor_confidence_impact_on_investment_45_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.455
+    state_bureaucrats_investment_pool_efficiency_mult = 0.455
+    state_capitalists_investment_pool_efficiency_mult = 0.455
+    state_farmers_investment_pool_efficiency_mult = 0.455
+    state_clergymen_investment_pool_efficiency_mult = 0.455
+    state_aristocrats_investment_pool_efficiency_mult = 0.455
+}
+
+
+Investor_confidence_impact_on_investment_46_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.465
+    state_bureaucrats_investment_pool_efficiency_mult = 0.465
+    state_capitalists_investment_pool_efficiency_mult = 0.465
+    state_farmers_investment_pool_efficiency_mult = 0.465
+    state_clergymen_investment_pool_efficiency_mult = 0.465
+    state_aristocrats_investment_pool_efficiency_mult = 0.465
+}
+
+
+Investor_confidence_impact_on_investment_47_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.475
+    state_bureaucrats_investment_pool_efficiency_mult = 0.475
+    state_capitalists_investment_pool_efficiency_mult = 0.475
+    state_farmers_investment_pool_efficiency_mult = 0.475
+    state_clergymen_investment_pool_efficiency_mult = 0.475
+    state_aristocrats_investment_pool_efficiency_mult = 0.475
+}
+
+
+Investor_confidence_impact_on_investment_48_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.485
+    state_bureaucrats_investment_pool_efficiency_mult = 0.485
+    state_capitalists_investment_pool_efficiency_mult = 0.485
+    state_farmers_investment_pool_efficiency_mult = 0.485
+    state_clergymen_investment_pool_efficiency_mult = 0.485
+    state_aristocrats_investment_pool_efficiency_mult = 0.485
+}
+
+
+Investor_confidence_impact_on_investment_49_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.495
+    state_bureaucrats_investment_pool_efficiency_mult = 0.495
+    state_capitalists_investment_pool_efficiency_mult = 0.495
+    state_farmers_investment_pool_efficiency_mult = 0.495
+    state_clergymen_investment_pool_efficiency_mult = 0.495
+    state_aristocrats_investment_pool_efficiency_mult = 0.495
+}
+
+
+Investor_confidence_impact_on_investment_50_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = 0.505
+    state_bureaucrats_investment_pool_efficiency_mult = 0.505
+    state_capitalists_investment_pool_efficiency_mult = 0.505
+    state_farmers_investment_pool_efficiency_mult = 0.505
+    state_clergymen_investment_pool_efficiency_mult = 0.505
+    state_aristocrats_investment_pool_efficiency_mult = 0.505
+}
+
+
+Investor_confidence_impact_on_investment_minus_1_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.0150
+    state_bureaucrats_investment_pool_efficiency_mult = -0.0150
+    state_capitalists_investment_pool_efficiency_mult = -0.0150
+    state_farmers_investment_pool_efficiency_mult = -0.0150
+    state_clergymen_investment_pool_efficiency_mult = -0.0150
+    state_aristocrats_investment_pool_efficiency_mult = -0.0150
+}
+
+
+Investor_confidence_impact_on_investment_minus_2_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.0250
+    state_bureaucrats_investment_pool_efficiency_mult = -0.0250
+    state_capitalists_investment_pool_efficiency_mult = -0.0250
+    state_farmers_investment_pool_efficiency_mult = -0.0250
+    state_clergymen_investment_pool_efficiency_mult = -0.0250
+    state_aristocrats_investment_pool_efficiency_mult = -0.0250
+}
+
+
+Investor_confidence_impact_on_investment_minus_3_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.0350
+    state_bureaucrats_investment_pool_efficiency_mult = -0.0350
+    state_capitalists_investment_pool_efficiency_mult = -0.0350
+    state_farmers_investment_pool_efficiency_mult = -0.0350
+    state_clergymen_investment_pool_efficiency_mult = -0.0350
+    state_aristocrats_investment_pool_efficiency_mult = -0.0350
+}
+
+
+Investor_confidence_impact_on_investment_minus_4_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.0450
+    state_bureaucrats_investment_pool_efficiency_mult = -0.0450
+    state_capitalists_investment_pool_efficiency_mult = -0.0450
+    state_farmers_investment_pool_efficiency_mult = -0.0450
+    state_clergymen_investment_pool_efficiency_mult = -0.0450
+    state_aristocrats_investment_pool_efficiency_mult = -0.0450
+}
+
+
+Investor_confidence_impact_on_investment_minus_5_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.0550
+    state_bureaucrats_investment_pool_efficiency_mult = -0.0550
+    state_capitalists_investment_pool_efficiency_mult = -0.0550
+    state_farmers_investment_pool_efficiency_mult = -0.0550
+    state_clergymen_investment_pool_efficiency_mult = -0.0550
+    state_aristocrats_investment_pool_efficiency_mult = -0.0550
+}
+
+
+Investor_confidence_impact_on_investment_minus_6_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.0650
+    state_bureaucrats_investment_pool_efficiency_mult = -0.0650
+    state_capitalists_investment_pool_efficiency_mult = -0.0650
+    state_farmers_investment_pool_efficiency_mult = -0.0650
+    state_clergymen_investment_pool_efficiency_mult = -0.0650
+    state_aristocrats_investment_pool_efficiency_mult = -0.0650
+}
+
+
+Investor_confidence_impact_on_investment_minus_7_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.0750
+    state_bureaucrats_investment_pool_efficiency_mult = -0.0750
+    state_capitalists_investment_pool_efficiency_mult = -0.0750
+    state_farmers_investment_pool_efficiency_mult = -0.0750
+    state_clergymen_investment_pool_efficiency_mult = -0.0750
+    state_aristocrats_investment_pool_efficiency_mult = -0.0750
+}
+
+
+Investor_confidence_impact_on_investment_minus_8_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.0850
+    state_bureaucrats_investment_pool_efficiency_mult = -0.0850
+    state_capitalists_investment_pool_efficiency_mult = -0.0850
+    state_farmers_investment_pool_efficiency_mult = -0.0850
+    state_clergymen_investment_pool_efficiency_mult = -0.0850
+    state_aristocrats_investment_pool_efficiency_mult = -0.0850
+}
+
+
+Investor_confidence_impact_on_investment_minus_9_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.0950
+    state_bureaucrats_investment_pool_efficiency_mult = -0.0950
+    state_capitalists_investment_pool_efficiency_mult = -0.0950
+    state_farmers_investment_pool_efficiency_mult = -0.0950
+    state_clergymen_investment_pool_efficiency_mult = -0.0950
+    state_aristocrats_investment_pool_efficiency_mult = -0.0950
+}
+
+
+Investor_confidence_impact_on_investment_minus_10_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.105
+    state_bureaucrats_investment_pool_efficiency_mult = -0.105
+    state_capitalists_investment_pool_efficiency_mult = -0.105
+    state_farmers_investment_pool_efficiency_mult = -0.105
+    state_clergymen_investment_pool_efficiency_mult = -0.105
+    state_aristocrats_investment_pool_efficiency_mult = -0.105
+}
+
+
+Investor_confidence_impact_on_investment_minus_11_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.115
+    state_bureaucrats_investment_pool_efficiency_mult = -0.115
+    state_capitalists_investment_pool_efficiency_mult = -0.115
+    state_farmers_investment_pool_efficiency_mult = -0.115
+    state_clergymen_investment_pool_efficiency_mult = -0.115
+    state_aristocrats_investment_pool_efficiency_mult = -0.115
+}
+
+
+Investor_confidence_impact_on_investment_minus_12_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.125
+    state_bureaucrats_investment_pool_efficiency_mult = -0.125
+    state_capitalists_investment_pool_efficiency_mult = -0.125
+    state_farmers_investment_pool_efficiency_mult = -0.125
+    state_clergymen_investment_pool_efficiency_mult = -0.125
+    state_aristocrats_investment_pool_efficiency_mult = -0.125
+}
+
+
+Investor_confidence_impact_on_investment_minus_13_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.135
+    state_bureaucrats_investment_pool_efficiency_mult = -0.135
+    state_capitalists_investment_pool_efficiency_mult = -0.135
+    state_farmers_investment_pool_efficiency_mult = -0.135
+    state_clergymen_investment_pool_efficiency_mult = -0.135
+    state_aristocrats_investment_pool_efficiency_mult = -0.135
+}
+
+
+Investor_confidence_impact_on_investment_minus_14_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.145
+    state_bureaucrats_investment_pool_efficiency_mult = -0.145
+    state_capitalists_investment_pool_efficiency_mult = -0.145
+    state_farmers_investment_pool_efficiency_mult = -0.145
+    state_clergymen_investment_pool_efficiency_mult = -0.145
+    state_aristocrats_investment_pool_efficiency_mult = -0.145
+}
+
+
+Investor_confidence_impact_on_investment_minus_15_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.155
+    state_bureaucrats_investment_pool_efficiency_mult = -0.155
+    state_capitalists_investment_pool_efficiency_mult = -0.155
+    state_farmers_investment_pool_efficiency_mult = -0.155
+    state_clergymen_investment_pool_efficiency_mult = -0.155
+    state_aristocrats_investment_pool_efficiency_mult = -0.155
+}
+
+
+Investor_confidence_impact_on_investment_minus_16_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.165
+    state_bureaucrats_investment_pool_efficiency_mult = -0.165
+    state_capitalists_investment_pool_efficiency_mult = -0.165
+    state_farmers_investment_pool_efficiency_mult = -0.165
+    state_clergymen_investment_pool_efficiency_mult = -0.165
+    state_aristocrats_investment_pool_efficiency_mult = -0.165
+}
+
+
+Investor_confidence_impact_on_investment_minus_17_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.175
+    state_bureaucrats_investment_pool_efficiency_mult = -0.175
+    state_capitalists_investment_pool_efficiency_mult = -0.175
+    state_farmers_investment_pool_efficiency_mult = -0.175
+    state_clergymen_investment_pool_efficiency_mult = -0.175
+    state_aristocrats_investment_pool_efficiency_mult = -0.175
+}
+
+
+Investor_confidence_impact_on_investment_minus_18_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.185
+    state_bureaucrats_investment_pool_efficiency_mult = -0.185
+    state_capitalists_investment_pool_efficiency_mult = -0.185
+    state_farmers_investment_pool_efficiency_mult = -0.185
+    state_clergymen_investment_pool_efficiency_mult = -0.185
+    state_aristocrats_investment_pool_efficiency_mult = -0.185
+}
+
+
+Investor_confidence_impact_on_investment_minus_19_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.195
+    state_bureaucrats_investment_pool_efficiency_mult = -0.195
+    state_capitalists_investment_pool_efficiency_mult = -0.195
+    state_farmers_investment_pool_efficiency_mult = -0.195
+    state_clergymen_investment_pool_efficiency_mult = -0.195
+    state_aristocrats_investment_pool_efficiency_mult = -0.195
+}
+
+
+Investor_confidence_impact_on_investment_minus_20_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.205
+    state_bureaucrats_investment_pool_efficiency_mult = -0.205
+    state_capitalists_investment_pool_efficiency_mult = -0.205
+    state_farmers_investment_pool_efficiency_mult = -0.205
+    state_clergymen_investment_pool_efficiency_mult = -0.205
+    state_aristocrats_investment_pool_efficiency_mult = -0.205
+}
+
+
+Investor_confidence_impact_on_investment_minus_21_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.215
+    state_bureaucrats_investment_pool_efficiency_mult = -0.215
+    state_capitalists_investment_pool_efficiency_mult = -0.215
+    state_farmers_investment_pool_efficiency_mult = -0.215
+    state_clergymen_investment_pool_efficiency_mult = -0.215
+    state_aristocrats_investment_pool_efficiency_mult = -0.215
+}
+
+
+Investor_confidence_impact_on_investment_minus_22_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.225
+    state_bureaucrats_investment_pool_efficiency_mult = -0.225
+    state_capitalists_investment_pool_efficiency_mult = -0.225
+    state_farmers_investment_pool_efficiency_mult = -0.225
+    state_clergymen_investment_pool_efficiency_mult = -0.225
+    state_aristocrats_investment_pool_efficiency_mult = -0.225
+}
+
+
+Investor_confidence_impact_on_investment_minus_23_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.235
+    state_bureaucrats_investment_pool_efficiency_mult = -0.235
+    state_capitalists_investment_pool_efficiency_mult = -0.235
+    state_farmers_investment_pool_efficiency_mult = -0.235
+    state_clergymen_investment_pool_efficiency_mult = -0.235
+    state_aristocrats_investment_pool_efficiency_mult = -0.235
+}
+
+
+Investor_confidence_impact_on_investment_minus_24_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.245
+    state_bureaucrats_investment_pool_efficiency_mult = -0.245
+    state_capitalists_investment_pool_efficiency_mult = -0.245
+    state_farmers_investment_pool_efficiency_mult = -0.245
+    state_clergymen_investment_pool_efficiency_mult = -0.245
+    state_aristocrats_investment_pool_efficiency_mult = -0.245
+}
+
+
+Investor_confidence_impact_on_investment_minus_25_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.255
+    state_bureaucrats_investment_pool_efficiency_mult = -0.255
+    state_capitalists_investment_pool_efficiency_mult = -0.255
+    state_farmers_investment_pool_efficiency_mult = -0.255
+    state_clergymen_investment_pool_efficiency_mult = -0.255
+    state_aristocrats_investment_pool_efficiency_mult = -0.255
+}
+
+
+Investor_confidence_impact_on_investment_minus_26_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.265
+    state_bureaucrats_investment_pool_efficiency_mult = -0.265
+    state_capitalists_investment_pool_efficiency_mult = -0.265
+    state_farmers_investment_pool_efficiency_mult = -0.265
+    state_clergymen_investment_pool_efficiency_mult = -0.265
+    state_aristocrats_investment_pool_efficiency_mult = -0.265
+}
+
+
+Investor_confidence_impact_on_investment_minus_27_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.275
+    state_bureaucrats_investment_pool_efficiency_mult = -0.275
+    state_capitalists_investment_pool_efficiency_mult = -0.275
+    state_farmers_investment_pool_efficiency_mult = -0.275
+    state_clergymen_investment_pool_efficiency_mult = -0.275
+    state_aristocrats_investment_pool_efficiency_mult = -0.275
+}
+
+
+Investor_confidence_impact_on_investment_minus_28_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.285
+    state_bureaucrats_investment_pool_efficiency_mult = -0.285
+    state_capitalists_investment_pool_efficiency_mult = -0.285
+    state_farmers_investment_pool_efficiency_mult = -0.285
+    state_clergymen_investment_pool_efficiency_mult = -0.285
+    state_aristocrats_investment_pool_efficiency_mult = -0.285
+}
+
+
+Investor_confidence_impact_on_investment_minus_29_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.295
+    state_bureaucrats_investment_pool_efficiency_mult = -0.295
+    state_capitalists_investment_pool_efficiency_mult = -0.295
+    state_farmers_investment_pool_efficiency_mult = -0.295
+    state_clergymen_investment_pool_efficiency_mult = -0.295
+    state_aristocrats_investment_pool_efficiency_mult = -0.295
+}
+
+
+Investor_confidence_impact_on_investment_minus_30_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.305
+    state_bureaucrats_investment_pool_efficiency_mult = -0.305
+    state_capitalists_investment_pool_efficiency_mult = -0.305
+    state_farmers_investment_pool_efficiency_mult = -0.305
+    state_clergymen_investment_pool_efficiency_mult = -0.305
+    state_aristocrats_investment_pool_efficiency_mult = -0.305
+}
+
+
+Investor_confidence_impact_on_investment_minus_31_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.315
+    state_bureaucrats_investment_pool_efficiency_mult = -0.315
+    state_capitalists_investment_pool_efficiency_mult = -0.315
+    state_farmers_investment_pool_efficiency_mult = -0.315
+    state_clergymen_investment_pool_efficiency_mult = -0.315
+    state_aristocrats_investment_pool_efficiency_mult = -0.315
+}
+
+
+Investor_confidence_impact_on_investment_minus_32_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.325
+    state_bureaucrats_investment_pool_efficiency_mult = -0.325
+    state_capitalists_investment_pool_efficiency_mult = -0.325
+    state_farmers_investment_pool_efficiency_mult = -0.325
+    state_clergymen_investment_pool_efficiency_mult = -0.325
+    state_aristocrats_investment_pool_efficiency_mult = -0.325
+}
+
+
+Investor_confidence_impact_on_investment_minus_33_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.335
+    state_bureaucrats_investment_pool_efficiency_mult = -0.335
+    state_capitalists_investment_pool_efficiency_mult = -0.335
+    state_farmers_investment_pool_efficiency_mult = -0.335
+    state_clergymen_investment_pool_efficiency_mult = -0.335
+    state_aristocrats_investment_pool_efficiency_mult = -0.335
+}
+
+
+Investor_confidence_impact_on_investment_minus_34_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.345
+    state_bureaucrats_investment_pool_efficiency_mult = -0.345
+    state_capitalists_investment_pool_efficiency_mult = -0.345
+    state_farmers_investment_pool_efficiency_mult = -0.345
+    state_clergymen_investment_pool_efficiency_mult = -0.345
+    state_aristocrats_investment_pool_efficiency_mult = -0.345
+}
+
+
+Investor_confidence_impact_on_investment_minus_35_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.355
+    state_bureaucrats_investment_pool_efficiency_mult = -0.355
+    state_capitalists_investment_pool_efficiency_mult = -0.355
+    state_farmers_investment_pool_efficiency_mult = -0.355
+    state_clergymen_investment_pool_efficiency_mult = -0.355
+    state_aristocrats_investment_pool_efficiency_mult = -0.355
+}
+
+
+Investor_confidence_impact_on_investment_minus_36_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.365
+    state_bureaucrats_investment_pool_efficiency_mult = -0.365
+    state_capitalists_investment_pool_efficiency_mult = -0.365
+    state_farmers_investment_pool_efficiency_mult = -0.365
+    state_clergymen_investment_pool_efficiency_mult = -0.365
+    state_aristocrats_investment_pool_efficiency_mult = -0.365
+}
+
+
+Investor_confidence_impact_on_investment_minus_37_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.375
+    state_bureaucrats_investment_pool_efficiency_mult = -0.375
+    state_capitalists_investment_pool_efficiency_mult = -0.375
+    state_farmers_investment_pool_efficiency_mult = -0.375
+    state_clergymen_investment_pool_efficiency_mult = -0.375
+    state_aristocrats_investment_pool_efficiency_mult = -0.375
+}
+
+
+Investor_confidence_impact_on_investment_minus_38_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.385
+    state_bureaucrats_investment_pool_efficiency_mult = -0.385
+    state_capitalists_investment_pool_efficiency_mult = -0.385
+    state_farmers_investment_pool_efficiency_mult = -0.385
+    state_clergymen_investment_pool_efficiency_mult = -0.385
+    state_aristocrats_investment_pool_efficiency_mult = -0.385
+}
+
+
+Investor_confidence_impact_on_investment_minus_39_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.395
+    state_bureaucrats_investment_pool_efficiency_mult = -0.395
+    state_capitalists_investment_pool_efficiency_mult = -0.395
+    state_farmers_investment_pool_efficiency_mult = -0.395
+    state_clergymen_investment_pool_efficiency_mult = -0.395
+    state_aristocrats_investment_pool_efficiency_mult = -0.395
+}
+
+
+Investor_confidence_impact_on_investment_minus_40_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.405
+    state_bureaucrats_investment_pool_efficiency_mult = -0.405
+    state_capitalists_investment_pool_efficiency_mult = -0.405
+    state_farmers_investment_pool_efficiency_mult = -0.405
+    state_clergymen_investment_pool_efficiency_mult = -0.405
+    state_aristocrats_investment_pool_efficiency_mult = -0.405
+}
+
+
+Investor_confidence_impact_on_investment_minus_41_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.415
+    state_bureaucrats_investment_pool_efficiency_mult = -0.415
+    state_capitalists_investment_pool_efficiency_mult = -0.415
+    state_farmers_investment_pool_efficiency_mult = -0.415
+    state_clergymen_investment_pool_efficiency_mult = -0.415
+    state_aristocrats_investment_pool_efficiency_mult = -0.415
+}
+
+
+Investor_confidence_impact_on_investment_minus_42_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.425
+    state_bureaucrats_investment_pool_efficiency_mult = -0.425
+    state_capitalists_investment_pool_efficiency_mult = -0.425
+    state_farmers_investment_pool_efficiency_mult = -0.425
+    state_clergymen_investment_pool_efficiency_mult = -0.425
+    state_aristocrats_investment_pool_efficiency_mult = -0.425
+}
+
+
+Investor_confidence_impact_on_investment_minus_43_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.435
+    state_bureaucrats_investment_pool_efficiency_mult = -0.435
+    state_capitalists_investment_pool_efficiency_mult = -0.435
+    state_farmers_investment_pool_efficiency_mult = -0.435
+    state_clergymen_investment_pool_efficiency_mult = -0.435
+    state_aristocrats_investment_pool_efficiency_mult = -0.435
+}
+
+
+Investor_confidence_impact_on_investment_minus_44_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.445
+    state_bureaucrats_investment_pool_efficiency_mult = -0.445
+    state_capitalists_investment_pool_efficiency_mult = -0.445
+    state_farmers_investment_pool_efficiency_mult = -0.445
+    state_clergymen_investment_pool_efficiency_mult = -0.445
+    state_aristocrats_investment_pool_efficiency_mult = -0.445
+}
+
+
+Investor_confidence_impact_on_investment_minus_45_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.455
+    state_bureaucrats_investment_pool_efficiency_mult = -0.455
+    state_capitalists_investment_pool_efficiency_mult = -0.455
+    state_farmers_investment_pool_efficiency_mult = -0.455
+    state_clergymen_investment_pool_efficiency_mult = -0.455
+    state_aristocrats_investment_pool_efficiency_mult = -0.455
+}
+
+
+Investor_confidence_impact_on_investment_minus_46_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.465
+    state_bureaucrats_investment_pool_efficiency_mult = -0.465
+    state_capitalists_investment_pool_efficiency_mult = -0.465
+    state_farmers_investment_pool_efficiency_mult = -0.465
+    state_clergymen_investment_pool_efficiency_mult = -0.465
+    state_aristocrats_investment_pool_efficiency_mult = -0.465
+}
+
+
+Investor_confidence_impact_on_investment_minus_47_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.475
+    state_bureaucrats_investment_pool_efficiency_mult = -0.475
+    state_capitalists_investment_pool_efficiency_mult = -0.475
+    state_farmers_investment_pool_efficiency_mult = -0.475
+    state_clergymen_investment_pool_efficiency_mult = -0.475
+    state_aristocrats_investment_pool_efficiency_mult = -0.475
+}
+
+
+Investor_confidence_impact_on_investment_minus_48_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.485
+    state_bureaucrats_investment_pool_efficiency_mult = -0.485
+    state_capitalists_investment_pool_efficiency_mult = -0.485
+    state_farmers_investment_pool_efficiency_mult = -0.485
+    state_clergymen_investment_pool_efficiency_mult = -0.485
+    state_aristocrats_investment_pool_efficiency_mult = -0.485
+}
+
+
+Investor_confidence_impact_on_investment_minus_49_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.495
+    state_bureaucrats_investment_pool_efficiency_mult = -0.495
+    state_capitalists_investment_pool_efficiency_mult = -0.495
+    state_farmers_investment_pool_efficiency_mult = -0.495
+    state_clergymen_investment_pool_efficiency_mult = -0.495
+    state_aristocrats_investment_pool_efficiency_mult = -0.495
+}
+
+
+Investor_confidence_impact_on_investment_minus_50_5 = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+
+    state_shopkeepers_investment_pool_efficiency_mult = -0.505
+    state_bureaucrats_investment_pool_efficiency_mult = -0.505
+    state_capitalists_investment_pool_efficiency_mult = -0.505
+    state_farmers_investment_pool_efficiency_mult = -0.505
+    state_clergymen_investment_pool_efficiency_mult = -0.505
+    state_aristocrats_investment_pool_efficiency_mult = -0.505
+	}

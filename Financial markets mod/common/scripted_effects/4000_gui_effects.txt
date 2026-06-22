@@ -1,0 +1,21 @@
+﻿finance_cycle_tabs = {
+    if = {
+        # When there are more tabs cycle to next one
+        limit = {
+            has_variable = $tab_variable$
+            var:$tab_variable$ < $tab_count$
+        }
+        change_variable = {
+            name = $tab_variable$
+            add = 1
+        }
+    }
+    else = {
+        # If there is no variable we set it
+        set_variable = {
+            name = $tab_variable$
+            value = 1
+        }
+    }
+}
+

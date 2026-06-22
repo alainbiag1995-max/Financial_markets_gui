@@ -1,0 +1,206 @@
+﻿# Root = country
+
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+
+#  ██████╗ ██████╗ ███╗   ███╗██████╗  █████╗ ████████╗██╗██████╗ ██╗██╗     ██╗████████╗██╗   ██╗
+# ██╔════╝██╔═══██╗████╗ ████║██╔══██╗██╔══██╗╚══██╔══╝██║██╔══██╗██║██║     ██║╚══██╔══╝╚██╗ ██╔╝
+# ██║     ██║   ██║██╔████╔██║██████╔╝███████║   ██║   ██║██████╔╝██║██║     ██║   ██║    ╚████╔╝
+# ██║     ██║   ██║██║╚██╔╝██║██╔═══╝ ██╔══██║   ██║   ██║██╔══██╗██║██║     ██║   ██║     ╚██╔╝
+# ╚██████╗╚██████╔╝██║ ╚═╝ ██║██║     ██║  ██║   ██║   ██║██████╔╝██║███████╗██║   ██║      ██║
+#  ╚═════╝ ╚═════╝ ╚═╝     ╚═╝╚═╝     ╚═╝  ╚═╝   ╚═╝   ╚═╝╚═════╝ ╚═╝╚══════╝╚═╝   ╚═╝      ╚═╝
+
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+
+
+on_game_started_after_lobby = {
+	on_actions = {
+
+		Tolomundus_game_started = yes
+	
+}
+}
+
+on_monthly_pulse_country = {
+	on_actions = {
+    	tolomundus_on_monthly_pulse_country
+    }
+}
+
+on_yearly_pulse_country = {
+	on_actions = {
+    	tolomundus_on_yearly_pulse_country
+    }
+}
+
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+
+# ██████╗ ██╗   ██╗██╗     ███████╗███████╗
+# ██╔══██╗██║   ██║██║     ██╔════╝██╔════╝
+# ██████╔╝██║   ██║██║     ███████╗█████╗
+# ██╔═══╝ ██║   ██║██║     ╚════██║██╔══╝
+# ██║     ╚██████╔╝███████╗███████║███████╗
+# ╚═╝      ╚═════╝ ╚══════╝╚══════╝╚══════╝
+
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+
+
+Tolomundus_game_started = {
+	effect = {
+		every_country = { #les on actions n'ont pas de scope défini de base, sauf ceux précisant country dans leur titre
+			
+			Economic_financiarization_impact = yes 
+
+			Tol_financiarization_on_monthly_update = yes
+
+			
+
+			if = {
+				limit = {
+					var:Financiarization_rate>0}
+			
+			Building_profits_quarterly = yes  
+
+		Market_sentiment_game_initialization  = yes 
+
+		Capitalization_game_initialization = yes 
+
+		Stock_market_Total_capitalization_full_calculation_initialization = yes
+
+		Update_market_capitalization_leaderboard_International = yes
+
+		
+
+		set_variable = {
+			name = Tolomundus_what_month_is_it
+			value = 1
+		}
+		}
+Tolomundus_effect_sidebar_errors = yes
+	}
+	}
+}
+
+tolomundus_on_monthly_pulse_country = {
+
+
+
+    effect = {
+Tol_financiarization_on_monthly_update = yes
+	if = {
+				limit = {
+					var:Financiarization_rate>0}
+
+
+		Tol_financiarization_on_monthly_update = yes
+	
+		if = { #Quarterly results calculations
+			limit = {
+				 var:Tolomundus_what_month_is_it = 1 
+			}
+
+			Building_profits_quarterly_industry = yes 
+			Building_profits_quarterly_agriculture = yes 
+			Capitalization_fundamentals_industry = yes
+			Capitalization_fundamentals_agriculture = yes
+
+			#TODO FOR ALL: Quarterly results announcements and impact on financial markets (cf doc)
+
+}
+
+if = { #Quarterly results calculations
+			limit = {
+				 var:Tolomundus_what_month_is_it = 2 
+			}
+
+			Building_profits_quarterly_mining = yes 
+Building_profits_quarterly_plantations = yes 
+Capitalization_fundamentals_mining = yes
+Capitalization_fundamentals_plantations = yes 
+
+}
+
+if = { #Quarterly results calculations
+			limit = {
+				 var:Tolomundus_what_month_is_it = 3 
+			}
+
+			Building_profits_quarterly_urban = yes
+Building_profits_quarterly_other_resources = yes
+Capitalization_fundamentals_urban = yes
+Capitalization_fundamentals_other_resources = yes
+
+
+}
+
+if = { #Quarterly results calculations
+			limit = {
+				 var:Tolomundus_what_month_is_it = 4 
+			}
+
+			Building_profits_quarterly_private_infrastructure = yes  
+#Building_profits_quarterly_subsistence = yes 
+Capitalization_fundamentals_private_infrastructure = yes
+#pas de capitalisation des fermes de subsistance
+
+
+}
+
+
+
+		Market_sentiment_caluclation_full = yes #todo 
+		Capitalization_calculation_full = yes  #todo
+		#Industry_recession_calculation = yes Etait pour test Ajouter le bon icone
+
+		
+
+		change_variable = {
+			name = Tolomundus_what_month_is_it
+			add = 1
+		}
+
+		if = {
+			limit = {
+				 var:Tolomundus_what_month_is_it > 4
+			}
+			set_variable = {
+				name = Tolomundus_what_month_is_it
+				value = 1
+			}
+		}
+	}		
+
+}
+}
+
+
+
+tolomundus_on_yearly_pulse_country = {
+    effect = {
+
+every_country = {
+
+
+Economic_financiarization_impact = yes 
+Update_market_capitalization_leaderboard_International = yes #yearly, but re-calculated each time you press the finance button
+
+
+
+}
+}
+}

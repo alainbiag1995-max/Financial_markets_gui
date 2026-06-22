@@ -1,0 +1,611 @@
+﻿
+#These scopes are all desactivated for now as they generate 50k errors at start, just to prevent a few units errors to appear
+
+
+Tolomundus_building_errors = {
+	
+
+
+fix_variable_error = {
+	variable = tooling_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Food_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Textile_capitalization_fundamentals
+}
+
+
+fix_variable_error = {
+	variable = Furniture_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Glassworks_capitalization_fundamentals
+}
+
+
+fix_variable_error = {
+	variable = Paper_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Chemical_plants_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Explosives_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Synthetics_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Steel_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Motor_industry_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Shipyard_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Automotive_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Electrics_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Arms_industry_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Artillery_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Munition_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Coal_mine_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Iron_mine_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Lead_mine_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Sulfur_mine_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Gold_mine_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Gold_fields_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Urban_center_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Arts_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Power_plants_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Logging_camps_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Rubber_plantations_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Fishing_wharfs_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Whaling_stations_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Oil_rigs_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Rye_farm_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Wheat_farm_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Rice_farm_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Maize_farm_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Millet_farm_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Livestock_ranch_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Vineyard_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Cotton_plantation_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Coffee_plantation_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Cotton_plantation_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Dye_plantation_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Opium_plantation_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Tea_plantation_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Tobacco_plantation_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Sugar_plantation_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Banana_plantation_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Silk_plantation_capitalization_fundamentals
+}
+
+fix_variable_error = {
+	variable = Port_capitalization_fundamentals
+}
+fix_variable_error = {
+	variable = Railway_capitalization_fundamentals
+}
+fix_variable_error = {
+	variable = Trade_center_capitalization_fundamentals
+}
+fix_variable_error = {
+	variable = Manor_house_capitalization_fundamentals
+}
+fix_variable_error = {
+	variable = Financial_district_capitalization_fundamentals
+}
+
+}
+
+Tolomundus_market_sentiment_errors = {
+
+
+
+fix_variable_error = {
+	variable = Investor_confidence
+}
+
+fix_variable_error = {
+	variable = Market_vix_index
+}
+
+fix_variable_error = {
+	variable = profit_valuation_overall_target
+}
+
+fix_variable_error = {
+	variable = loss_making_building_valuation_target 
+}
+
+fix_variable_error = {
+	variable = Investor_confidence_impact_on_investment_index  
+}
+
+}
+
+Tolomundus_effect_recession_errors = {
+
+	fix_variable_error = {
+		variable = Industry_recession_impact 
+	}
+	
+}
+
+Tolomundus_effect_sidebar_errors = {
+
+
+	fix_variable_error = {
+		variable = gui_sidebar_finance_button
+	}
+	
+}
+
+Tolomundus_test_errors = {
+
+
+	fix_variable_error = {
+		variable = Stock_market_variation_value
+	}
+	
+
+	fix_variable_error = {
+		variable = Stock_market_in_points
+	}
+
+	fix_variable_error = {
+		variable = Investor_confidence
+	}
+
+	fix_variable_error = {
+		variable = Financiarization_rate
+	}
+
+	fix_variable_error = {
+		variable = Vix
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_variation_value_weekly
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w11
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w10
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w09
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w08
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w07
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w06
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w05
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w04
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w03
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w02
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w01
+	}
+
+	fix_variable_error = {
+		variable = Stock_market_history_w00
+	}
+	
+	}
+
+tolomundus_profit_weekly__industry_errors = {
+
+
+	fix_variable_error = {
+		variable = tooling_profit_total_profits_weekly
+	}
+	
+	fix_variable_error = {
+		variable = building_food_industry_total_profits_weekly
+	}
+	
+
+	fix_variable_error = {
+		variable = building_textile_mill_total_profits_weekly
+	}
+	
+
+	fix_variable_error = {
+		variable = building_furniture_manufactory_total_profits_weekly
+	}
+
+	
+
+	fix_variable_error = {
+		variable = building_glassworks_total_profits_weekly
+	}
+
+
+
+	fix_variable_error = {
+		variable = building_paper_mill_total_profits_weekly
+	}
+
+	
+
+	fix_variable_error = {
+		variable = building_chemical_plant_total_profits_weekly
+	}
+
+	
+
+		fix_variable_error = {
+		variable = building_explosives_factory_total_profits_weekly
+	}
+
+	
+
+	fix_variable_error = {
+		variable = building_synthetics_plant_total_profits_weekly
+	}
+
+	
+
+	
+
+	fix_variable_error = {
+		variable = building_shipyard_total_profits_weekly
+	}
+
+	
+
+	fix_variable_error = {
+		variable = building_automotive_industry_total_profits_weekly
+	}
+
+	
+fix_variable_error = {
+		variable = building_electrics_industry_total_profits_weekly
+	}
+	
+	
+fix_variable_error = {
+		variable = building_arms_industry_total_profits_weekly
+	}
+
+	
+
+	fix_variable_error = {
+		variable = building_artillery_foundry_total_profits_weekly
+	}
+
+	
+	fix_variable_error = {
+		variable = building_munition_plant_total_profits_weekly
+	}
+
+	
+	
+	}
+
+
+	tolomundus_profit_weekly__agriculture_errors = {
+
+
+		fix_variable_error = {
+			variable = building_rye_farm_total_profits_weekly }
+
+
+
+			fix_variable_error = {
+			variable = building_wheat_farm_total_profits_weekly }
+
+		
+
+			fix_variable_error = {
+			variable = building_rice_farm_total_profits_weekly }
+
+		
+
+			fix_variable_error = {
+			variable = building_maize_farm_total_profits_weekly }
+
+		
+
+			fix_variable_error = {
+			variable = building_millet_farm_total_profits_weekly }
+
+
+			fix_variable_error = {
+			variable = building_livestock_ranch_total_profits_weekly }
+
+
+			fix_variable_error = {
+			variable = building_vineyard_total_profits_weekly }
+
+			
+
+			
+}
+
+			tolomundus_profit_weekly_mining_errors = {
+
+				fix_variable_error = {
+			variable = building_coal_mine_total_profits_weekly }
+
+
+			fix_variable_error = {
+			variable = building_iron_mine_total_profits_weekly }
+
+
+			fix_variable_error = {
+			variable = building_lead_mine_total_profits_weekly }
+
+
+			fix_variable_error = {
+			variable = building_sulfur_mine_total_profits_weekly }
+
+			
+
+			fix_variable_error = {
+			variable = building_gold_mine_total_profits_weekly }
+
+
+			fix_variable_error = {
+			variable = building_gold_field_total_profits_weekly }
+ 
+}
+
+			tolomundus_profit_weekly_plantations_errors = {
+
+				fix_variable_error = {
+			variable = building_coffee_plantation_total_profits_weekly } 
+
+			
+			fix_variable_error = {
+			variable = building_cotton_plantation_total_profits_weekly } 
+
+
+			fix_variable_error = {
+			variable = building_dye_plantation_total_profits_weekly  } 
+
+
+			fix_variable_error = {
+			variable = building_opium_plantation_total_profits_weekly  } 
+
+
+			fix_variable_error = {
+			variable = building_tea_plantation_total_profits_weekly  } 
+
+
+			fix_variable_error = {
+			variable = building_tobacco_plantation_total_profits_weekly  } 
+
+		
+
+			fix_variable_error = {
+			variable = building_sugar_plantation_total_profits_weekly  } 
+
+
+			fix_variable_error = {
+			variable = building_banana_plantation_total_profits_weekly  } 
+
+
+			fix_variable_error = {
+			variable = building_silk_plantation_total_profits_weekly  } 
+ 
+ } 
+
+			tolomundus_profit_weekly_urban_errors = {
+
+				fix_variable_error = {
+			variable = building_urban_center_total_profits_weekly  }
+
+
+			fix_variable_error = {
+			variable = building_art_academy_total_profits_weekly  }
+
+
+			fix_variable_error = {
+			variable = building_power_plant_total_profits_weekly  }
+ 
+
+}
+
+			tolomundus_profit_weekly_other_resources_errors = {
+
+				fix_variable_error = {
+			variable = building_logging_camp_total_profits_weekly  }
+
+		
+
+			fix_variable_error = {
+			variable = building_rubber_plantation_total_profits_weekly  }
+
+
+			fix_variable_error = {
+			variable = building_fishing_wharf_total_profits_weekly  }
+
+	
+
+			fix_variable_error = {
+			variable = building_whaling_station_total_profits_weekly  }
+
+
+
+			fix_variable_error = {
+			variable = building_oil_rig_total_profits_weekly  }
+
+ 
+}
+
+			tolomundus_profit_weekly_private_infrastructure_errors = {
+
+				fix_variable_error = {
+			variable = building_port_total_profits_weekly  }
+
+
+
+			fix_variable_error = {
+			variable = building_railway_total_profits_weekly  }
+
+	
+
+			fix_variable_error = {
+			variable = building_trade_center_total_profits_weekly  }
+
+
+
+			fix_variable_error = {
+			variable = building_manor_house_total_profits_weekly  }
+
+
+
+			fix_variable_error = {
+			variable = building_financial_district_total_profits_weekly   }
+
+		 
+
+
+ }

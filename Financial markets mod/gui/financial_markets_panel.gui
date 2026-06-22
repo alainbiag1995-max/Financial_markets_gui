@@ -1,0 +1,3390 @@
+﻿
+
+@panel_width_minus_10 = 530			# used to be 450
+@panel_width = 550			# used to be 460
+@panel_width_half = 270				# used to be 230
+@panel_width_plus_10 = 550  		# used to be 470
+@panel_width_plus_14 = 554			# used to be 474
+@panel_width_plus_14_half = 277		# used to be 237
+@panel_width_plus_20 = 560			# used to be 480
+@panel_width_plus_30 = 570			# used to be 490
+@panel_width_plus_70 = 610			# used to be 530
+
+types finance_base_panel_types {
+
+
+
+    type finance_base_panel = default_block_window {
+
+      
+
+
+
+        name = "finance_base_panel"
+        datacontext = "[GetMetaPlayer.GetPlayedOrObservedCountry]"
+        visible = "[GetVariableSystem.HasValue('com_open_window', 'gui_sidebar_finance_button')]"
+
+
+
+        blockoverride "animation_state_block" {
+
+            state = {
+                name = _show
+           on_finish = "[InformationPanelBar.ClosePanel]"
+                on_finish = "[MapListPanelManager.CloseCurrentPanel]"
+
+            }
+
+
+
+            state = {
+                name = _hide
+                on_finish = "[GetVariableSystem.Clear('com_fullscreen')]"
+                   on_finish = "[GetScriptedGui('sgui_finance_base_tab_reset').Execute(GuiScope.SetRoot(Country.MakeScope).End)]"
+
+            }
+
+        }
+
+
+#Vanilla code cancellations. These stunts are performed by highly trained professionals. Don't try this at home
+blockoverride "entire_back_button" {}
+blockoverride "header_close_button" {}
+blockoverride "map_modes_button" {}
+blockoverride "scrollarea_backgrounds" {}
+blockoverride "scrollarea_content_vbox" {}
+blockoverride "fixed_bottom" {}
+blockoverride "bottom_spacing" {}
+#End of cancellations
+
+
+
+
+	### HEADER
+	blockoverride "window_header" {
+					widget = {
+						size = { @panel_width_plus_20 102 }
+
+						### BG
+						widget = {
+							size = { 690 106 }
+							position = { 0 -4 }
+							parentanchor = hcenter
+
+							using = sidepanel_top_header
+						}
+
+						### TEXT
+						block "header_texts" {
+							flowcontainer = {
+								parentanchor = center
+
+								block "header_texts_before" {}
+
+								textbox = {
+									using = header_font_fancy
+									using = header_font_fancy_size
+
+									block "window_header_name" {
+										raw_text = "Default Window Name"
+									}
+
+										align = hcenter|nobaseline
+
+									autoresize = yes
+
+									block "header_texts_maximum_size" {
+										maximumsize = { 395 70 }
+									}
+
+									multiline = yes
+									fontsize_min = 17
+
+									default_format = "#header"
+								}
+							}
+						}
+
+					
+
+					
+									}
+								}
+							
+					
+
+
+        blockoverride "window_header_name" {
+
+            text = gg_panel_base_title
+
+            default_format = "#title"
+
+        }
+
+
+
+        back_button_large = {
+
+           position = { 60 30 }
+           parentanchor = top|left
+            onclick = "[GetVariableSystem.Clear('com_open_window')]"
+           onclick = "[GetVariableSystem.Clear('com_alert_action')]"
+            input_action = "back"
+
+        }
+
+        close_button_large = {
+
+            name = "tutorial_highlight_close_button"
+            parentanchor = top|right
+            onclick = "[GetVariableSystem.Clear('com_open_window')]"
+            onclick = "[GetVariableSystem.Clear('com_alert_action')]"
+            shortcut = "close_window"
+            position = { 112 30 }
+
+        }
+
+
+
+        blockoverride "back_button_fullscreen" {}
+
+        blockoverride "close_button_position" {
+
+            visible = no
+
+        }
+
+widget = {
+  
+ position  = { 500 250 }
+    size = { 80 100 } # Matches the size of your shape
+    
+ 
+
+    # Your actual image that gets cut into the shape
+    icon = {
+        name = "my_image_inside_the_mask"
+        texture = "gfx/interface/icons/Sidebar/Investor_confidence_windows.dds"
+        size = { 100% 100% }
+    }
+}
+
+      blockoverride "fixed_top" {
+
+            tab_buttons = {
+
+                # Researcher
+
+                blockoverride "first_button_icon" {
+                }
+                blockoverride "first_button" {
+                    text = Finance_main_tab
+                }
+                blockoverride "first_button_tooltip" {
+                    tooltip = Finance_main_tab
+                }
+                blockoverride "first_button_click" {
+                    onclick = "[GetScriptedGui('sgui_finance_base_tab_general').Execute(GuiScope.SetRoot(Country.MakeScope).End)]"
+                }
+                blockoverride "first_button_visibility" {
+                    visible = "[GetScriptedGui('sgui_finance_base_tab_general').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+                }
+                blockoverride "first_button_visibility_checked" {
+
+                    visible = "[Not(GetScriptedGui('sgui_finance_base_tab_general').IsShown(GuiScope.SetRoot(Country.MakeScope).End))]"
+                }
+                blockoverride "first_button_selected" {
+                    text = Finance_main_tab
+                }
+
+        
+                # Sectors
+                blockoverride "second_button" {
+                    text = Finance_sector_tab
+                }
+
+                blockoverride "second_button_tooltip" {
+                    tooltip = Finance_sector_tab
+                }
+
+                blockoverride "second_button_click" {
+                    onclick = "[GetScriptedGui('sgui_finance_base_tab_domestic_sectors').Execute(GuiScope.SetRoot(Country.MakeScope).End)]"
+                }
+
+                blockoverride "second_button_visibility" {
+                    visible = "[GetScriptedGui('sgui_finance_base_tab_domestic_sectors').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+                }
+
+                blockoverride "second_button_visibility_checked" {
+                    visible = "[Not(GetScriptedGui('sgui_finance_base_tab_domestic_sectors').IsShown(GuiScope.SetRoot(Country.MakeScope).End))]"
+                }
+
+                blockoverride "second_button_selected" {
+                    text = Finance_sector_tab
+                }
+
+
+
+                # Analytics
+
+                blockoverride "third_button" {
+                    text = Finance_Analytics
+                }
+
+                blockoverride "third_button_tooltip" {
+                    tooltip = Finance_Analytics
+                }
+
+                blockoverride "third_button_click" {
+                    onclick = "[GetScriptedGui('sgui_finance_base_tab_Analytics').Execute(GuiScope.SetRoot(Country.MakeScope).End)]"
+                }
+
+                blockoverride "third_button_visibility" {
+                    visible = "[GetScriptedGui('sgui_finance_base_tab_Analytics').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+                }
+
+                blockoverride "third_button_visibility_checked" {
+                    visible = "[Not(GetScriptedGui('sgui_finance_base_tab_Analytics').IsShown(GuiScope.SetRoot(Country.MakeScope).End))]"
+                }
+
+                blockoverride "third_button_selected" {
+                    text = Finance_Analytics
+                }
+
+
+
+                # International markets
+
+                blockoverride "fourth_button" {
+                    text = Finance_international_markets
+                }
+
+                blockoverride "fourth_button_tooltip" {
+                    tooltip = Finance_international_markets
+                }
+
+                blockoverride "fourth_button_click" {
+                    onclick = "[GetScriptedGui('sgui_finance_base_tab_International_markets').Execute(GuiScope.SetRoot(Country.MakeScope).End)]"
+                }
+
+                blockoverride "fourth_button_visibility" {
+                    visible = "[GetScriptedGui('sgui_finance_base_tab_International_markets').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+                }
+
+                blockoverride "fourth_button_visibility_checked" {
+                    visible = "[Not(GetScriptedGui('sgui_finance_base_tab_International_markets').IsShown(GuiScope.SetRoot(Country.MakeScope).End))]"
+                }
+
+                blockoverride "fourth_button_selected" {
+                    text = Finance_international_markets
+                }
+
+
+
+                  # History
+
+                blockoverride "fifth_button" {
+                    text = Finance_History
+                }
+
+                blockoverride "fifth_button_tooltip" {
+                    tooltip = Finance_History
+                }
+
+                blockoverride "fifth_button_click" {
+                    onclick = "[GetScriptedGui('sgui_finance_base_tab_History').Execute(GuiScope.SetRoot(Country.MakeScope).End)]"
+                }
+
+                blockoverride "fifth_button_visibility" {
+                    visible = "[GetScriptedGui('sgui_finance_base_tab_History').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+                }
+
+                blockoverride "fifth_button_visibility_checked" {
+                    visible = "[Not(GetScriptedGui('sgui_finance_base_tab_History').IsShown(GuiScope.SetRoot(Country.MakeScope).End))]"
+                }
+
+                blockoverride "fifth_button_selected" {
+                    text = Finance_History
+                }
+
+
+            } 
+
+            
+
+
+
+
+
+    #        	widget = { size = { 1 10 }} #I have no idea what this does
+
+
+
+####### We are on the first tab ##################
+
+
+
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_general').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { 20 30 }
+
+    spacing = 0
+
+    
+
+
+
+    #################################################
+
+    ### ROW 1: LABELS (your header line)
+
+    #################################################
+
+
+
+    flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+         parentanchor = hcenter
+
+      
+
+        widget = {
+
+            size = { 100 30 }
+
+  #          background = { using = entry_bg_fancy }
+
+
+
+   tooltip = Capitalisation_totale_tooltip
+
+
+
+            textbox = {
+                text = Capitalisation_totale
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+
+            }
+
+        }
+
+
+
+
+        widget = {
+
+              size = { 100 30 }
+
+    tooltip = Capitalisation_totale_tooltip
+
+ #background = { using = entry_bg_fancy }
+
+            textbox = {
+                text = Var_7D
+               align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+
+        widget = {
+
+              size = { 100 30 }
+
+            tooltip = Capitalisation_totale_tooltip
+
+  #background = { using = entry_bg_fancy }
+
+            textbox = {
+                text = Var_30D
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+
+        widget = {
+
+              size = { 100 30 }
+            tooltip = Capitalisation_totale_tooltip
+
+ #background = { using = entry_bg_fancy }
+
+
+
+            textbox = {
+                text = Var_1Y
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+        }
+
+ 
+
+        widget = {
+             size = { 100 30 }
+
+            tooltip = Capitalisation_totale_tooltip
+
+ #background = { using = entry_bg_fancy }
+
+
+
+            textbox = {
+                text = P_E_ratio
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+ 
+
+        widget = {
+
+              size = { 100 30 }
+            tooltip = Capitalisation_totale_tooltip
+
+ #background = { using = entry_bg_fancy }
+
+
+
+            textbox = {
+                text = Capitalisation_world_ranking
+                align = hcenter
+                parentanchor = hcenter
+            }
+
+        }
+
+    }
+
+
+
+    #################################################
+
+    ### ROW 2: VALUES (your variables line)
+
+    #################################################
+
+
+
+    flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+
+
+
+        widget = {
+
+              size = { 100 30 }
+             tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = " £ [Country.MakeScope.Var('Stock_market_total_capitalization').GetValue|1]m"
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+
+
+        widget = {
+
+              size = { 100 30 }
+
+             tooltip = Capitalisation_totale_tooltip
+
+   #         background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = "[Country.MakeScope.Var('var_7j_domestic_stock_market_full').GetValue|%+1]"
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+
+
+        widget = {
+
+               size = { 100 30 }
+             tooltip = Capitalisation_totale_tooltip
+
+   #         background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = "[Country.MakeScope.Var('var_30j_domestic_stock_market_full').GetValue|%+1]"
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+
+
+        widget = {
+
+              size = { 100 30 }
+             tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = "[Country.MakeScope.Var('var_1a_domestic_stock_market_full').GetValue|%+1]"
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+              size = { 100 30 }
+             tooltip = Capitalisation_totale_tooltip
+
+  #          background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = " [Country.MakeScope.Var('pe_ratio_domestic_stock_market_full').GetValue|1]x"
+                align = hcenter|nobaseline
+               parentanchor = hcenter
+            }
+        }
+
+
+
+        widget = {
+            size = { 100 30 }
+            tooltip = Capitalisation_totale_tooltip
+   #         background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = " [Country.MakeScope.Var('world_rank_domestic_stock_market_full').GetValue]"
+                align = hcenter|nobaseline
+               parentanchor = hcenter
+            }
+
+        }
+
+    }
+
+
+
+    flowcontainer = {
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_general').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+
+    margin = { 0 -10 }
+
+    spacing = 0
+
+
+widget = {
+
+    divider_gold = {
+
+        size = { 670 10 } } }
+
+}
+
+
+
+
+
+flowcontainer = { 
+    direction = vertical
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_general').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+
+    margin = { 106 -70 }
+    spacing = 0
+
+
+
+    flowcontainer = {
+
+        direction = horizontal
+        spacing = 106
+         parentanchor = hcenter
+
+      
+
+
+
+
+
+widget = {
+
+    vertical_divider_full = {
+        size = { 10 65 } } }
+
+
+
+
+
+widget = {
+
+    vertical_divider_full = {
+        size = { 10 65 } } }
+
+
+
+widget = {
+    vertical_divider_full = {
+        size = { 10 65 } } }
+
+
+
+widget = {
+    vertical_divider_full = {
+        size = { 10 65 } } }
+
+widget = {
+    vertical_divider_full = {
+        size = { 10 65 } } } } }
+
+
+
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_general').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { 70 40 }
+
+    spacing = 0
+
+    
+ flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Stock_market_history_domestic
+                   align = hcenter|nobaseline
+                parentanchor = hcenter
+                     fontsize = 20
+        #        align = hcenter|nobaseline
+          #      parentanchor = hcenter
+            }
+
+        }
+
+
+
+
+
+}
+}
+
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_general').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { -22 -100 }
+
+    spacing = 0
+
+    
+ flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+}
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_general').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { -22 -70 }
+
+    spacing = 0
+
+    
+ flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+margin = { 0 -70 }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_2
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+margin = { 0 -40 }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_3
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+margin = { 0 -30 }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_4
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+margin = { 0 -40 }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_5
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+margin = { 0 -30 }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_6
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+}
+
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_general').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { 70 45 }
+
+    spacing = 0
+
+    
+ flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Stock_market_breakdown_domestic_1
+                   align = hcenter|nobaseline
+                parentanchor = hcenter
+                     fontsize = 20
+        #        align = hcenter|nobaseline
+          #      parentanchor = hcenter
+            }
+
+        }
+
+}
+}
+
+
+
+
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_general').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { -22 -110 }
+
+    spacing = 0
+
+    
+ flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value_%
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -70 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Extractive
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -40 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Staples
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -30 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Crops
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -40 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Services
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -30 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Infra
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -40 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Financials
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+
+
+}
+
+
+
+}
+
+
+
+
+
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_domestic_sectors').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { 20 30 }
+
+    spacing = 0
+
+    
+
+
+
+    #################################################
+
+    ### ROW 1: LABELS (your header line)
+
+    #################################################
+
+
+
+    flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+         parentanchor = hcenter
+
+      
+
+        widget = {
+
+            size = { 100 30 }
+
+  #          background = { using = entry_bg_fancy }
+
+
+
+   tooltip = Capitalisation_totale_tooltip
+
+
+
+            textbox = {
+                text = Capitalisation_totale
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+
+            }
+
+        }
+
+
+
+
+        widget = {
+
+              size = { 100 30 }
+
+    tooltip = Capitalisation_totale_tooltip
+
+ #background = { using = entry_bg_fancy }
+
+            textbox = {
+                text = Var_7D
+               align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+
+        widget = {
+
+              size = { 100 30 }
+
+            tooltip = Capitalisation_totale_tooltip
+
+  #background = { using = entry_bg_fancy }
+
+            textbox = {
+                text = Var_30D
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+
+        widget = {
+
+              size = { 100 30 }
+            tooltip = Capitalisation_totale_tooltip
+
+ #background = { using = entry_bg_fancy }
+
+
+
+            textbox = {
+                text = Var_1Y
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+        }
+
+ 
+
+        widget = {
+             size = { 100 30 }
+
+            tooltip = Capitalisation_totale_tooltip
+
+ #background = { using = entry_bg_fancy }
+
+
+
+            textbox = {
+                text = P_E_ratio
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+ 
+
+        widget = {
+
+              size = { 100 30 }
+            tooltip = Capitalisation_totale_tooltip
+
+ #background = { using = entry_bg_fancy }
+
+
+
+            textbox = {
+                text = Capitalisation_world_ranking
+                align = hcenter
+                parentanchor = hcenter
+            }
+
+        }
+
+    }
+
+
+
+    #################################################
+
+    ### ROW 2: VALUES (your variables line)
+
+    #################################################
+
+
+
+    flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+
+
+
+        widget = {
+
+              size = { 100 30 }
+             tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = " £ [Country.MakeScope.Var('Stock_market_total_capitalization').GetValue|1]m"
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+
+
+        widget = {
+
+              size = { 100 30 }
+
+             tooltip = Capitalisation_totale_tooltip
+
+   #         background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = "[Country.MakeScope.Var('var_7j_domestic_stock_market_full').GetValue|%+1]"
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+
+
+        widget = {
+
+               size = { 100 30 }
+             tooltip = Capitalisation_totale_tooltip
+
+   #         background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = "[Country.MakeScope.Var('var_30j_domestic_stock_market_full').GetValue|%+1]"
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+
+
+        widget = {
+
+              size = { 100 30 }
+             tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = "[Country.MakeScope.Var('var_1a_domestic_stock_market_full').GetValue|%+1]"
+                align = hcenter|nobaseline
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+              size = { 100 30 }
+             tooltip = Capitalisation_totale_tooltip
+
+  #          background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = " [Country.MakeScope.Var('pe_ratio_domestic_stock_market_full').GetValue|1]x"
+                align = hcenter|nobaseline
+               parentanchor = hcenter
+            }
+        }
+
+
+
+        widget = {
+            size = { 100 30 }
+            tooltip = Capitalisation_totale_tooltip
+   #         background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = " [Country.MakeScope.Var('world_rank_domestic_stock_market_full').GetValue]"
+                align = hcenter|nobaseline
+               parentanchor = hcenter
+            }
+
+        }
+
+    }
+
+
+
+    flowcontainer = {
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_domestic_sectors').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+
+    margin = { 0 -10 }
+
+    spacing = 0
+
+
+widget = {
+
+    divider_gold = {
+
+        size = { 670 10 } } }
+
+}
+
+
+
+
+
+flowcontainer = { 
+    direction = vertical
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_domestic_sectors').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+
+    margin = { 106 -70 }
+    spacing = 0
+
+
+
+    flowcontainer = {
+
+        direction = horizontal
+        spacing = 106
+         parentanchor = hcenter
+
+      
+
+
+
+
+
+widget = {
+
+    vertical_divider_full = {
+        size = { 10 65 } } }
+
+
+
+
+
+widget = {
+
+    vertical_divider_full = {
+        size = { 10 65 } } }
+
+
+
+widget = {
+    vertical_divider_full = {
+        size = { 10 65 } } }
+
+
+
+widget = {
+    vertical_divider_full = {
+        size = { 10 65 } } }
+
+widget = {
+    vertical_divider_full = {
+        size = { 10 65 } } } } }
+
+
+
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_domestic_sectors').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { 70 40 }
+
+    spacing = 0
+
+    
+ flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Stock_market_history_domestic
+                   align = hcenter|nobaseline
+                parentanchor = hcenter
+                     fontsize = 20
+        #        align = hcenter|nobaseline
+          #      parentanchor = hcenter
+            }
+
+        }
+
+
+
+
+
+}
+}
+
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_domestic_sectors').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { -22 -100 }
+
+    spacing = 0
+
+    
+ flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+}
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_domestic_sectors').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { -22 -70 }
+
+    spacing = 0
+
+    
+ flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+margin = { 0 -70 }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_2
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+margin = { 0 -40 }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_3
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+margin = { 0 -30 }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_4
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+margin = { 0 -40 }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_5
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+margin = { 0 -30 }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_6
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Value_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+
+ widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Trend_domestic_title
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+}
+
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_domestic_sectors').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { 70 45 }
+
+    spacing = 0
+
+    
+ flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Stock_market_breakdown_domestic_1
+                   align = hcenter|nobaseline
+                parentanchor = hcenter
+                     fontsize = 20
+        #        align = hcenter|nobaseline
+          #      parentanchor = hcenter
+            }
+
+        }
+
+}
+}
+
+
+
+
+flowcontainer = {
+
+    direction = vertical
+
+
+
+    ### ONLY SHOW IN TAB 1
+
+   visible = "[GetScriptedGui('sgui_finance_base_tab_domestic_sectors').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+ 
+    margin = { -22 -110 }
+
+    spacing = 0
+
+    
+ flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value_%
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -70 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Extractive
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -40 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Staples
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -30 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Crops
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -40 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Services
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -30 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Infra
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+flowcontainer = {
+
+        direction = horizontal
+        spacing = 8
+   parentanchor = hcenter
+
+  margin = { -158 -40 }
+
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Financials
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+         widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+        widget = {
+
+              size = { 100 100 }
+ #            tooltip = Capitalisation_totale_tooltip
+
+    #        background = { using = entry_bg }
+
+
+
+            textbox = {
+                raw_text = Period_stock_domestic_1_Industry_value
+         #    
+      
+               align = left|nobaseline
+          
+                parentanchor = hcenter
+            }
+
+        }
+
+}
+
+
+
+}
+
+#################Next page
+widget = {
+    size = { 1210 820 }
+    position = { 26 84 }
+    visible = "[GetScriptedGui('sgui_finance_base_tab_International_markets').IsShown(GuiScope.SetRoot(Country.MakeScope).End)]"
+
+  
+    flowcontainer = {
+        direction = horizontal
+        spacing = 12
+ 
+
+        flowcontainer = {
+            direction = vertical
+            spacing = 4
+            margin = { 20 7 }
+
+            dynamicgridbox = {
+                datamodel = "[GetGlobalList('list_ordered_international_capitalizations')]"
+                flipdirection = no
+   
+                
+                item = {
+                
+                    widget = {
+                        size = { 1200 34 }
+                        datacontext = "[Scope.GetCountry]"
+
+                        background = {
+               
+                            texture = "gfx/interface/backgrounds/fancy_pattern_2.dds"
+                            color = { 0.92 0.68 0.24 0.42 }
+                            using = frame_small_mask
+                        }
+                        
+                        widget = {
+                   
+                            position = { 0 3 }
+                            size = { 5 28 }
+                            background = { texture = "gfx/interface/backgrounds/fancy_pattern_2.dds" color = { 1.0 0.76 0.22 0.95 } }
+                        }
+                        
+                        textbox = {
+                            position = { 40 0 }
+                            size = { 42 34 }
+                            raw_text = "[Country.GetFlagTextIcon]"
+                            tooltip = "[Country.GetNameNoFormatting]"
+                            align = left|nobaseline
+                        }
+                        
+                        textbox = {
+                            position = { 152 5 }
+                            size = { 1000 24 }
+                            fontsize = 16
+                            align = nobaseline|right
+                            raw_text = "[Country.MakeScope.Var('Stock_market_total_capitalization').GetValue|m] "
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,308 @@
+﻿# Root = country
+
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+
+#  ██████╗ ██████╗ ███╗   ███╗██████╗  █████╗ ████████╗██╗██████╗ ██╗██╗     ██╗████████╗██╗   ██╗
+# ██╔════╝██╔═══██╗████╗ ████║██╔══██╗██╔══██╗╚══██╔══╝██║██╔══██╗██║██║     ██║╚══██╔══╝╚██╗ ██╔╝
+# ██║     ██║   ██║██╔████╔██║██████╔╝███████║   ██║   ██║██████╔╝██║██║     ██║   ██║    ╚████╔╝
+# ██║     ██║   ██║██║╚██╔╝██║██╔═══╝ ██╔══██║   ██║   ██║██╔══██╗██║██║     ██║   ██║     ╚██╔╝
+# ╚██████╗╚██████╔╝██║ ╚═╝ ██║██║     ██║  ██║   ██║   ██║██████╔╝██║███████╗██║   ██║      ██║
+#  ╚═════╝ ╚═════╝ ╚═╝     ╚═╝╚═╝     ╚═╝  ╚═╝   ╚═╝   ╚═╝╚═════╝ ╚═╝╚══════╝╚═╝   ╚═╝      ╚═╝
+
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+############################################################################################################################################################
+
+on_game_started = {
+	on_actions = {
+		on_tolomundus_start
+	}
+}
+
+
+on_game_started_after_lobby = {
+	on_actions = {
+		on_tolomundus_start
+		com_topbar_setup_tolomundus
+	}
+}
+
+
+on_tolomundus_start = {
+	effect = {
+		tolomundus_test = yes
+	}
+}
+
+com_topbar_setup_tolomundus = {
+
+	
+
+
+
+	effect = {
+	
+
+
+
+add_com_topbar_element = {
+    element_name = com_topbar_element_tolomundus_stock_market_in_point
+}
+
+
+every_country = {
+    add_to_variable_list = {
+		name = com_topbar_second_line
+        target = scope:com_topbar_element_tolomundus_stock_market_in_point
+		
+
+
+
+}
+
+}
+
+
+
+
+
+		add_com_topbar_element = {
+    element_name = com_topbar_element_tolomundus_stock_up
+}
+
+
+every_country = {
+    limit = {
+        exists = THIS
+    }
+
+    if = {
+        limit = {
+            exists = scope:com_topbar_element_tolomundus_stock_up
+        }
+
+    add_to_variable_list = {
+		name = com_topbar_second_line
+        target = scope:com_topbar_element_tolomundus_stock_up
+		
+
+
+
+}
+
+}
+}
+
+
+add_com_topbar_element = {
+    element_name = com_topbar_element_tolomundus_stock_down
+}
+
+
+every_country = {
+    limit = {
+        exists = THIS
+    }
+
+     if = {
+        limit = {
+            exists = scope:com_topbar_element_tolomundus_stock_down
+        }
+
+    add_to_variable_list = {
+		name = com_topbar_second_line
+        target = scope:com_topbar_element_tolomundus_stock_down
+		
+
+}
+
+}
+
+}
+
+add_com_topbar_element = {
+    element_name = com_topbar_element_tolomundus_investor_confidence
+}
+
+
+every_country = {
+
+    limit = {
+        exists = THIS
+    }
+ if = {
+        limit = {
+            exists = scope:com_topbar_element_tolomundus_investor_confidence
+        }
+
+    add_to_variable_list = {
+		name = com_topbar_second_line
+        target = scope:com_topbar_element_tolomundus_investor_confidence
+		
+
+
+
+}
+
+}
+}
+
+add_com_topbar_element = {
+    element_name = com_topbar_element_tolomundus_low_volatility
+}
+
+
+every_country = {
+
+    limit = {
+        exists = THIS
+    }
+ if = {
+        limit = {
+            exists = scope:com_topbar_element_tolomundus_low_volatility
+        }
+    add_to_variable_list = {
+		name = com_topbar_second_line
+        target = scope:com_topbar_element_tolomundus_low_volatility
+		
+
+
+
+}
+
+}
+}
+
+add_com_topbar_element = {
+    element_name = com_topbar_element_tolomundus_stock_market_rally
+}
+
+
+every_country = {
+
+    limit = {
+        exists = THIS
+    }
+ if = {
+        limit = {
+            exists = scope:com_topbar_element_tolomundus_stock_market_rally
+        }
+    add_to_variable_list = {
+		name = com_topbar_second_line
+        target = scope:com_topbar_element_tolomundus_stock_market_rally
+		
+
+
+
+}
+
+}
+}
+
+add_com_topbar_element = {
+    element_name = com_topbar_element_tolomundus_stock_market_bull
+}
+
+
+every_country = {
+    limit = {
+        exists = THIS
+    }
+
+    if = {
+        limit = {
+            exists = scope:com_topbar_element_tolomundus_stock_market_bull
+        }
+    add_to_variable_list = {
+		name = com_topbar_second_line
+        target = scope:com_topbar_element_tolomundus_stock_market_bull
+		
+
+
+
+}
+
+}
+}
+add_com_topbar_element = {
+    element_name = com_topbar_element_tolomundus_stock_market_correction
+}
+
+
+every_country = {
+    limit = {
+        exists = THIS
+    }
+
+    if = {
+        limit = {
+            exists = scope:com_topbar_element_tolomundus_stock_market_correction
+        }
+    add_to_variable_list = {
+		name = com_topbar_second_line
+        target = scope:com_topbar_element_tolomundus_stock_market_correction
+		
+
+
+
+}
+
+}
+}
+
+add_com_topbar_element = {
+    element_name = com_topbar_element_tolomundus_stock_market_bear
+}
+
+
+every_country = {
+    limit = {
+        exists = THIS
+    }
+
+     if = {
+        limit = {
+            exists = scope:com_topbar_element_tolomundus_stock_market_bear
+        }
+    add_to_variable_list = {
+		name = com_topbar_second_line
+        target = scope:com_topbar_element_tolomundus_stock_market_bear
+		
+
+
+
+}
+
+}
+}
+
+add_com_topbar_element = {
+    element_name = com_topbar_element_tolomundus_stock_market_vix
+}
+
+
+
+}
+
+}
+
+
+
+
+
+
+
+
+
+# TEST ONLY: keep stock variables initialized on existing saves too.
+on_monthly_pulse = {
+	on_actions = {
+		on_tolomundus_start
+	}
+}

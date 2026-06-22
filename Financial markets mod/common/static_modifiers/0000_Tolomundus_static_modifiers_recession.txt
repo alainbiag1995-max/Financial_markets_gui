@@ -1,0 +1,201 @@
+﻿modifier_tolomundus_general_recession_2_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.02
+    building_group_bg_extraction_throughput_add = -0.02
+    building_group_bg_service_throughput_add = -0.02
+	building_group_bg_agriculture_throughput_add = -0.02
+	building_group_bg_plantations_throughput_add = -0.02
+    building_group_bg_ranching_throughput_add = -0.02
+    state_standard_of_living_add = -0.3
+
+    
+}
+
+
+modifier_tolomundus_general_recession_4_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.04
+    building_group_bg_extraction_throughput_add = -0.04
+    building_group_bg_service_throughput_add = -0.04
+	building_group_bg_agriculture_throughput_add = -0.04
+	building_group_bg_plantations_throughput_add = -0.04
+    building_group_bg_ranching_throughput_add = -0.04
+    state_standard_of_living_add = -0.6
+
+    
+}
+
+
+modifier_tolomundus_general_recession_6_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.06
+    building_group_bg_extraction_throughput_add = -0.06
+    building_group_bg_service_throughput_add = -0.06
+	building_group_bg_agriculture_throughput_add = -0.06
+	building_group_bg_plantations_throughput_add = -0.06
+    building_group_bg_ranching_throughput_add = -0.06
+    state_standard_of_living_add = -0.9
+
+    
+}
+
+modifier_tolomundus_general_recession_8_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.08
+    building_group_bg_extraction_throughput_add = -0.08
+    building_group_bg_service_throughput_add = -0.08
+	building_group_bg_agriculture_throughput_add = -0.08
+	building_group_bg_plantations_throughput_add = -0.08
+    building_group_bg_ranching_throughput_add = -0.08
+    state_standard_of_living_add = -1.2
+
+    
+}
+
+
+
+modifier_tolomundus_industry_recession_2_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.02
+    building_group_bg_extraction_throughput_add = -0.02
+    building_group_bg_service_throughput_add = -0.02
+    state_standard_of_living_add = -0.15
+
+    
+}
+
+modifier_tolomundus_industry_recession_4_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.04
+    building_group_bg_extraction_throughput_add = -0.04
+    building_group_bg_service_throughput_add = -0.04
+    state_standard_of_living_add = -0.3
+
+    
+}
+
+modifier_tolomundus_industry_recession_6_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.06
+    building_group_bg_extraction_throughput_add = -0.06
+    building_group_bg_service_throughput_add = -0.06
+    state_standard_of_living_add = -0.45
+
+    
+}
+
+modifier_tolomundus_industry_recession_8_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.08
+    building_group_bg_extraction_throughput_add = -0.08
+    building_group_bg_service_throughput_add = -0.08
+    state_standard_of_living_add = -0.6
+
+}
+
+modifier_tolomundus_industry_recession_10_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.1
+    building_group_bg_extraction_throughput_add = -0.1
+    building_group_bg_service_throughput_add = -0.1
+    state_standard_of_living_add = -0.75
+
+    
+}
+
+modifier_tolomundus_industry_recession_12_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.12
+    building_group_bg_extraction_throughput_add = -0.12
+    building_group_bg_service_throughput_add = -0.12
+    state_standard_of_living_add = -0.9
+
+    
+}
+
+modifier_tolomundus_industry_recession_14_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.14
+    building_group_bg_extraction_throughput_add = -0.14
+    building_group_bg_service_throughput_add = -0.14
+    state_standard_of_living_add = -1.1
+
+    
+}
+
+modifier_tolomundus_industry_recession_16_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.16
+    building_group_bg_extraction_throughput_add = -0.16
+    building_group_bg_service_throughput_add = -0.16
+    state_standard_of_living_add = -1.25
+
+    
+}
+
+modifier_tolomundus_industry_recession_18_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.18
+    building_group_bg_extraction_throughput_add = -0.18
+    building_group_bg_service_throughput_add = -0.18
+    state_standard_of_living_add = -1.4
+
+    
+}
+
+modifier_tolomundus_industry_recession_20_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+    building_group_bg_manufacturing_throughput_add = -0.2
+    building_group_bg_extraction_throughput_add = -0.2
+    building_group_bg_service_throughput_add = -0.2
+    state_standard_of_living_add = -1.55
+
+    
+}
+
+modifier_tolomundus_agriculture_recession_2_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+   	building_group_bg_agriculture_throughput_add = -0.02
+	building_group_bg_plantations_throughput_add = -0.02
+    building_group_bg_ranching_throughput_add = -0.02
+    state_standard_of_living_add = -0.15
+
+    
+}
+
+modifier_tolomundus_agriculture_recession_4_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+   	building_group_bg_agriculture_throughput_add = -0.04
+	building_group_bg_plantations_throughput_add = -0.04
+    building_group_bg_ranching_throughput_add = -0.04
+    state_standard_of_living_add = -0.3
+
+    
+}
+
+modifier_tolomundus_agriculture_recession_6_100 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	
+   	building_group_bg_agriculture_throughput_add = -0.06
+	building_group_bg_plantations_throughput_add = -0.06
+    building_group_bg_ranching_throughput_add = -0.06
+    state_standard_of_living_add = -0.45
+
+    
+}

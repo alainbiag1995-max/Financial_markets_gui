@@ -1,0 +1,123 @@
+﻿#This code was adapted from the magic mod
+
+finance_button_main = {
+	scope = country
+
+	# Cycle through tabs or close window
+	effect = {
+		finance_cycle_tabs = {
+			tab_count = 5
+			tab_variable = finance_base_panel_active_tab
+		}
+	}
+}
+
+
+sgui_finance_base_tab_reset = {
+	scope = country
+
+	is_shown = {
+		var:finance_base_panel_active_tab <= 1
+	}
+
+	effect = {
+		set_variable = {
+			name = finance_base_panel_active_tab
+			value = 0
+		}
+	}
+}
+
+sgui_finance_base_tab_general = {
+	scope = country
+
+	is_shown = {
+		OR = {
+			NOT = {
+				exists = var:finance_base_panel_active_tab
+			}
+			var:finance_base_panel_active_tab <= 1
+		}
+	}
+
+	effect = {
+		set_variable = {
+			name = finance_base_panel_active_tab
+			value = 1
+		}
+	}
+}
+
+sgui_finance_base_tab_domestic_sectors = {
+	scope = country
+
+	is_shown = {
+		var:finance_base_panel_active_tab ?= 2
+	}
+
+	effect = {
+		set_variable = {
+			name = finance_base_panel_active_tab
+			value = 2
+		}
+	}
+}
+
+sgui_finance_base_tab_Analytics = {
+	scope = country
+
+	is_shown = {
+		var:finance_base_panel_active_tab ?= 3
+	}
+
+	effect = {
+		set_variable = {
+			name = finance_base_panel_active_tab
+			value = 3
+		}
+	}
+}
+
+sgui_finance_base_tab_International_markets = {
+	scope = country
+
+	is_shown = {
+		var:finance_base_panel_active_tab ?= 4
+	}
+
+	effect = {
+		set_variable = {
+			name = finance_base_panel_active_tab
+			value = 4
+		}
+	}
+}
+
+
+sgui_finance_base_tab_History = {
+	scope = country
+
+	is_shown = {
+		var:finance_base_panel_active_tab ?= 5
+	}
+
+	effect = {
+		set_variable = {
+			name = finance_base_panel_active_tab
+			value = 5
+		}
+	}
+}
+
+#select_leaderboard_country = {
+ #   scope = country # Executed by the player country
+
+  #  effect = {
+        # 'this' is the player country.
+        # This dynamically captures the target_country passed by the UI.
+   #     set_variable = {
+    #        name = selected_market_country
+     #       target = scope:target_country
+      #  }
+    #}
+#}

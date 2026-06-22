@@ -1,0 +1,42 @@
+﻿Update_market_capitalization_leaderboard_International = {
+
+
+
+
+    #since scope is country, we can start this thing each time we click the button, even in multi
+   
+       
+        clear_global_variable_list = list_ordered_international_capitalizations
+
+        every_country = {
+            limit = {
+               
+                has_variable = Stock_market_total_capitalization
+            }
+
+          
+                add_to_global_variable_list = {
+                    name = list_before_order_international_capitalizations
+                    target = prev
+                }
+            
+        
+
+
+   ordered_in_global_list = {
+            variable = list_before_order_international_capitalizations
+            order_by = var:Stock_market_total_capitalization 
+            max = 10
+            check_range_bounds = no
+            
+          
+                add_to_global_variable_list = {
+                    name = list_ordered_international_capitalizations
+                    target = prev
+                }
+            }
+        }
+
+    
+        clear_global_variable_list = list_before_order_international_capitalizations
+    }

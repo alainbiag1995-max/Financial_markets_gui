@@ -1,0 +1,184 @@
+types Tolomundus_stock_topbar_tooltip_types {
+	type Tolomundus_Stock_Topbar_Tooltip = container {
+		minimumsize = { 500 -1 }
+		maximumsize = { 500 -1 }
+
+		background = {
+			using = paper_bg
+			margin = { -6 -6 }
+		}
+
+		flowcontainer = {
+			direction = vertical
+			spacing = 8
+			margin = { 10 8 }
+			minimumsize = { 480 -1 }
+			maximumsize = { 480 -1 }
+
+			# Default CMF text tooltip. This keeps all existing Topbar Framework tooltips usable.
+			textbox = {
+				text = "[Localize(Concatenate(Scope.GetFlagName, '_tooltip'))]"
+				autoresize = yes
+				maximumsize = { 470 -1 }
+				align = left|nobaseline
+			}
+
+			# Only Tolomundus stock elements define *_stock_graph in localization.
+			container = {
+				visible = "[Not(ObjectsEqual(Localize(Concatenate(Scope.GetFlagName, '_stock_graph')), Concatenate(Scope.GetFlagName, '_stock_graph')))]"
+				minimumsize = { 470 252 }
+				maximumsize = { 470 252 }
+
+				background = {
+					using = light_bg
+					margin = { 0 0 }
+				}
+
+				v3_plotline = {
+					parentanchor = hcenter
+					position = { 0 10 }
+
+					blockoverride "size" {
+						size = { 430 210 }
+					}
+					blockoverride "header" {
+						text = "TOLOMUNDUS_STOCK_GRAPH_TITLE"
+					}
+					blockoverride "singleitem" {
+						# Base pale line under the colored segments.
+						# The last points repeat the current value so a flat market continues to the right edge.
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 4.5
+							color = { 0.98 0.98 0.95 0.55 }
+							plotpoints = { { 0.0000 0.0563 } { 0.0667 0.1375 } { 0.1333 0.0875 } { 0.2000 0.2250 } { 0.2667 0.3187 } { 0.3333 0.4000 } { 0.4000 0.5125 } { 0.4667 0.6250 } { 0.5333 0.7375 } { 0.6000 0.8187 } { 0.6667 0.8688 } { 0.7333 0.9062 } { 0.8000 0.9062 } { 0.8667 0.9062 } { 0.9333 0.9062 } { 1.0000 0.9062 } }
+						}
+
+						# Segment 01: 4245 -> 4310 (rise)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.25 0.85 0.35 1.00 }
+							plotpoints = { { 0.0000 0.0563 } { 0.0667 0.1375 } }
+						}
+
+						# Segment 02: 4310 -> 4270 (fall)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.95 0.20 0.18 1.00 }
+							plotpoints = { { 0.0667 0.1375 } { 0.1333 0.0875 } }
+						}
+
+						# Segment 03: 4270 -> 4380 (rise)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.25 0.85 0.35 1.00 }
+							plotpoints = { { 0.1333 0.0875 } { 0.2000 0.2250 } }
+						}
+
+						# Segment 04: 4380 -> 4455 (rise)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.25 0.85 0.35 1.00 }
+							plotpoints = { { 0.2000 0.2250 } { 0.2667 0.3187 } }
+						}
+
+						# Segment 05: 4455 -> 4520 (rise)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.25 0.85 0.35 1.00 }
+							plotpoints = { { 0.2667 0.3187 } { 0.3333 0.4000 } }
+						}
+
+						# Segment 06: 4520 -> 4610 (rise)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.25 0.85 0.35 1.00 }
+							plotpoints = { { 0.3333 0.4000 } { 0.4000 0.5125 } }
+						}
+
+						# Segment 07: 4610 -> 4700 (rise)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.25 0.85 0.35 1.00 }
+							plotpoints = { { 0.4000 0.5125 } { 0.4667 0.6250 } }
+						}
+
+						# Segment 08: 4700 -> 4790 (rise)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.25 0.85 0.35 1.00 }
+							plotpoints = { { 0.4667 0.6250 } { 0.5333 0.7375 } }
+						}
+
+						# Segment 09: 4790 -> 4855 (rise)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.25 0.85 0.35 1.00 }
+							plotpoints = { { 0.5333 0.7375 } { 0.6000 0.8187 } }
+						}
+
+						# Segment 10: 4855 -> 4895 (rise)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.25 0.85 0.35 1.00 }
+							plotpoints = { { 0.6000 0.8187 } { 0.6667 0.8688 } }
+						}
+
+						# Segment 11: 4895 -> 4925 (rise)
+						plotline = {
+							size = { 100% 100% }
+							using = plot_line
+							width = 3.5
+							color = { 0.25 0.85 0.35 1.00 }
+							plotpoints = { { 0.6667 0.8688 } { 0.7333 0.9062 } }
+						}
+
+						# Segment 12-15: flat/no change to Now
+						plotline = { size = { 100% 100% } using = plot_line width = 3.5 color = { 0.95 0.95 0.88 0.95 } plotpoints = { { 0.7333 0.9062 } { 0.8000 0.9062 } } }
+						plotline = { size = { 100% 100% } using = plot_line width = 3.5 color = { 0.95 0.95 0.88 0.95 } plotpoints = { { 0.8000 0.9062 } { 0.8667 0.9062 } } }
+						plotline = { size = { 100% 100% } using = plot_line width = 3.5 color = { 0.95 0.95 0.88 0.95 } plotpoints = { { 0.8667 0.9062 } { 0.9333 0.9062 } } }
+						plotline = { size = { 100% 100% } using = plot_line width = 3.5 color = { 0.95 0.95 0.88 0.95 } plotpoints = { { 0.9333 0.9062 } { 1.0000 0.9062 } } }
+					}
+					blockoverride "maxvalue" { raw_text = "5000" }
+					blockoverride "minvalue" { raw_text = "4200" }
+					blockoverride "startdate" { raw_text = "6 Jan, 1836" }
+					blockoverride "enddate" { raw_text = "Now" }
+					blockoverride "multiitem" {}
+					blockoverride "extra_plotlines" {}
+					blockoverride "empty_state_visibility" { visible = no }
+					blockoverride "everything_that_is_not_empty_state_visibility" { visible = yes }
+					blockoverride "empty_state_text" { text = "GRAPH_NOT_INITIALIZED" }
+				}
+
+				textbox = {
+					text = "TOLOMUNDUS_STOCK_GRAPH_VALUES"
+					position = { 0 225 }
+					size = { 470 20 }
+					fontsize = 12
+					align = center|nobaseline
+				}
+			}
+		}
+	}
+}

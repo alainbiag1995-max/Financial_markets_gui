@@ -1,0 +1,98 @@
+﻿#Todo: monthly RNG for all building types. If possible, let's do it once for the whole world
+
+
+Daily_market_variation_RNG = { #Todo:Link between markets?
+        set_variable = {
+                name = RNG_market_variation #So this is the basis of the daily market variation
+                value = {
+                        fixed_range = {
+                                min =  -1.53
+                                max = 1.56 } #Very rough calc for 3% increase yearly on average
+                                }
+                                }
+
+       
+
+    }                            
+
+
+
+
+Stock_market_industry_tooling_daily_variation = {
+
+
+        set_variable = {
+                name = Tooling_stock_variation_multiple 
+                value = var:RNG_market_variation}
+
+        change_variable = { 
+                name = Tooling_stock_variation_multiple 
+                multiply = var:Beta_Tooling } #Not how real beta works but rough representation. This is done so that industrials are more volatile than rurals.
+
+                     
+        change_variable = { 
+                name = Tooling_stock_variation_multiple 
+                multiply = var:RNG_tooling_stock_multiple } #Todo, on an on monthly basis for performance. Range between 0.9 and 1.12
+        
+
+
+        change_variable = {
+                name = Tooling_stock_variation_multiple  
+                divide = 100 }
+
+        change_variable = {
+                name = Tooling_stock_variation_multiple  #So we have now a multiplier
+                add = 1 }
+
+
+        if = {
+                limit = {
+                        has_variable = Tooling_stock_variation_from_specific_info } #This is the variable per industry type that takes into account everything not RNG going on on this stock
+
+
+        change_variable = {
+                name = Tooling_stock_variation_multiple  
+                add = var:Tooling_stock_variation_from_specific_info } #Additive and NOT multiplicative. This master variable takes into account ALL market info, be it bubble, crash, fundamentals, etc.
+        }
+
+
+
+
+
+if = { 
+                limit = {
+                        has_variable = tooling_stock_market_value_in_million }
+
+        set_variable = {
+        name = tooling_stock_market_value_in_million_day_minus_1
+        value = var:tooling_stock_market_value_in_million }
+
+        change_variable = {
+                name = tooling_stock_market_value_in_million  
+                multiply = var:Tooling_stock_variation_multiple }
+        
+ 
+        }
+
+
+if = { 
+                limit = {
+                       NOT = { has_variable = tooling_stock_market_value_in_million }}
+
+        set_variable = {
+        name = tooling_stock_market_value_day_minus_1
+        value = var:tooling_stock_market_value }
+
+        change_variable = {
+                name = Tooling_stock_variation_multiple  
+                multiply = var:Tooling_stock_variation_multiple }
+        
+
+      
+        }
+
+               remove_variable = Tooling_stock_variation_multiple
+
+         }
+
+

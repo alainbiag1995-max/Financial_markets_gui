@@ -1,0 +1,1354 @@
+﻿Building_profits_quarterly = {
+
+
+Building_profits_quarterly_industry = yes 
+Building_profits_quarterly_agriculture = yes 
+Building_profits_quarterly_mining = yes 
+Building_profits_quarterly_plantations = yes 
+Building_profits_quarterly_urban = yes
+Building_profits_quarterly_other_resources = yes  
+Building_profits_quarterly_private_infrastructure = yes  
+
+
+}
+
+
+
+Building_profits_quarterly_industry =  {
+
+
+if = {
+        limit = {
+            has_building = building_tooling_workshop
+        }
+
+set_variable = {
+        name = tooling_profit_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_tooling_workshop
+                }
+                add = weekly_profit
+               
+            }
+        }
+    }
+
+change_variable = {
+        name = tooling_profit_total_profits_weekly
+        divide = 1000
+       
+   }
+   }
+
+if = {
+        limit = {
+            has_building = building_food_industry
+        }
+
+set_variable = {
+        name = building_food_industry_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_food_industry
+                }
+                add = weekly_profit
+            }
+        }
+    }
+
+    change_variable = {
+        name = building_food_industry_total_profits_weekly
+        divide = 1000
+       
+   }
+
+ }
+  
+if = {
+        limit = {
+            has_building = building_textile_mill
+        }
+
+set_variable = {
+        name = building_textile_mill_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_textile_mill
+                }
+                add = weekly_profit
+            }
+        }
+    }
+
+    change_variable = {
+        name = building_textile_mill_total_profits_weekly
+        divide = 1000
+       
+   }
+
+}
+
+if = {
+        limit = {
+            has_building = building_furniture_manufactory
+        }
+    
+
+    set_variable = {
+        name = building_furniture_manufactory_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_furniture_manufactory
+                }
+                add = weekly_profit
+            }
+        }
+    }
+
+    change_variable = {
+        name = building_furniture_manufactory_total_profits_weekly
+        divide = 1000
+       
+   }
+
+}
+
+if = {
+        limit = {
+            has_building = building_glassworks
+        }
+
+
+set_variable = {
+        name = building_glassworks_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_glassworks
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_glassworks_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_paper_mill
+        }
+
+set_variable = {
+        name = building_paper_mill_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_paper_mill
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_paper_mill_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_chemical_plant
+        }
+
+set_variable = {
+        name = building_chemical_plant_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_chemical_plant
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_chemical_plant_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_explosives_factory
+        }
+
+set_variable = {
+        name = building_explosives_factory_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_explosives_factory
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_explosives_factory_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_synthetics_plant
+        }
+
+set_variable = {
+        name = building_synthetics_plant_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_synthetics_plant
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_synthetics_plant_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_steel_mill
+        }
+
+set_variable = {
+        name = building_steel_mill_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_steel_mill
+                }
+                add = weekly_profit
+            }
+        }
+    }
+     change_variable = {
+        name = building_steel_mill_total_profits_weekly
+        divide = 1000
+       
+   }
+
+    }
+
+    if = {
+        limit = {
+            has_building = building_motor_industry
+        }
+
+set_variable = {
+        name = building_motor_industry_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_motor_industry
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_motor_industry_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_shipyard
+        }
+
+set_variable = {
+        name = building_shipyard_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_shipyard
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_shipyard_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_automotive_industry
+        }
+
+set_variable = {
+        name = building_automotive_industry_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_automotive_industry
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_automotive_industry_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_electrics_industry
+        }
+
+
+set_variable = {
+        name = building_electrics_industry_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_electrics_industry
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_electrics_industry_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_arms_industry
+        }
+
+    
+
+
+
+set_variable = {
+        name = building_arms_industry_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_arms_industry
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_arms_industry_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_artillery_foundry
+        }
+
+
+set_variable = {
+        name = building_artillery_foundry_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_artillery_foundry
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_artillery_foundry_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_munition_plant
+        }
+
+
+set_variable = {
+        name = building_munition_plant_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_munition_plant
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_munition_plant_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+#tolomundus_profit_weekly__industry_errors = yes
+
+}
+
+######End of INDUSTRY, BEGINNING OF AGRO
+
+Building_profits_quarterly_agriculture =  {
+
+
+if = {
+        limit = {
+            has_building = building_rye_farm
+        }
+
+
+set_variable = {
+        name = building_rye_farm_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_rye_farm
+                }
+                add = weekly_profit
+            }
+        }
+    }
+ change_variable = {
+        name = building_rye_farm_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_wheat_farm
+        }
+
+
+set_variable = {
+        name = building_wheat_farm_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_wheat_farm
+                }
+                add = weekly_profit
+            }
+        }
+    }
+     change_variable = {
+        name = building_wheat_farm_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_rice_farm
+        }
+
+set_variable = {
+        name = building_rice_farm_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_rice_farm
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_rice_farm_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_maize_farm
+        }
+
+
+set_variable = {
+        name = building_maize_farm_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_maize_farm
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_maize_farm_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_millet_farm
+        }
+
+set_variable = {
+        name = building_millet_farm_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_millet_farm
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_millet_farm_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_livestock_ranch
+        }
+
+set_variable = {
+        name = building_livestock_ranch_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_livestock_ranch
+                }
+                add = weekly_profit
+            }
+        }
+    }
+      change_variable = {
+        name = building_livestock_ranch_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_vineyard
+        }
+
+
+set_variable = {
+        name = building_vineyard_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_vineyard
+                }
+                add = weekly_profit
+            }
+        }
+    }
+      change_variable = {
+        name = building_vineyard_total_profits_weekly
+        divide = 1000
+       
+   }
+
+    }
+
+
+#tolomundus_profit_weekly__agriculture_errors = yes
+
+}
+    #####ENF OF AGRO, BEGINNING OF MINING 
+
+Building_profits_quarterly_mining =  {
+
+
+if = {
+        limit = {
+            has_building = building_coal_mine
+        }
+
+
+set_variable = {
+        name = building_coal_mine_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_coal_mine
+                }
+                add = weekly_profit
+            }
+        }
+    }
+      change_variable = {
+        name = building_coal_mine_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_iron_mine
+        }
+
+
+set_variable = {
+        name = building_iron_mine_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_iron_mine
+                }
+                add = weekly_profit
+            }
+        }
+    }
+     change_variable = {
+        name = building_iron_mine_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_lead_mine
+        }
+
+
+
+    set_variable = {
+        name = building_lead_mine_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_lead_mine
+                }
+                add = weekly_profit
+            }
+        }
+    }
+      change_variable = {
+        name = building_lead_mine_total_profits_weekly
+        divide = 1000
+       
+   }
+     }
+
+     if = {
+        limit = {
+            has_building = building_sulfur_mine
+        }
+
+
+set_variable = {
+        name = building_sulfur_mine_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_sulfur_mine
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_sulfur_mine_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_gold_mine
+        }
+
+
+
+
+
+set_variable = {
+        name = building_gold_mine_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_gold_mine
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name = building_gold_mine_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_gold_field
+        }
+
+
+
+
+set_variable = {
+        name = building_gold_field_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_gold_field
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_gold_field_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+
+
+#tolomundus_profit_weekly_mining_errors = yes
+
+}
+####END OF MINING, BEGGINING OF PLANTATIONS 
+
+
+Building_profits_quarterly_plantations =  {
+
+
+if = {
+        limit = {
+            has_building = building_coffee_plantation
+        }
+
+
+set_variable = {
+        name = building_coffee_plantation_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_coffee_plantation
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_coffee_plantation_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+
+if = {
+        limit = {
+            has_building = building_cotton_plantation
+        }
+
+set_variable = {
+        name = building_cotton_plantation_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_cotton_plantation
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_cotton_plantation_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_dye_plantation
+        }
+    
+set_variable = {
+        name = building_dye_plantation_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_dye_plantation
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_dye_plantation_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_opium_plantation
+        }
+
+
+
+    set_variable = {
+        name = building_opium_plantation_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_opium_plantation
+                }
+                add = weekly_profit
+            }
+        }
+    }
+
+     change_variable = {
+        name = building_opium_plantation_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_tea_plantation
+        }
+
+
+ set_variable = {
+        name = building_tea_plantation_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_tea_plantation
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_tea_plantation_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+
+    if = {
+        limit = {
+            has_building = building_tobacco_plantation
+        }
+
+
+
+
+ set_variable = {
+        name = building_tobacco_plantation_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_tobacco_plantation
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_tobacco_plantation_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+
+    if = {
+        limit = {
+            has_building = building_sugar_plantation
+        }
+
+
+
+set_variable = {
+        name = building_sugar_plantation_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_sugar_plantation
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_sugar_plantation_total_profits_weekly
+        divide = 1000
+       
+   }
+
+}
+
+if = {
+        limit = {
+            has_building = building_banana_plantation
+        }
+
+    set_variable = {
+        name = building_banana_plantation_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_banana_plantation
+                }
+                add = weekly_profit
+            }
+        }
+    }
+ change_variable = {
+        name = building_banana_plantation_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_silk_plantation
+        }
+
+
+    set_variable = {
+        name = building_silk_plantation_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_silk_plantation
+                }
+                add = weekly_profit
+            }
+        }
+    }
+     change_variable = {
+        name = building_silk_plantation_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+
+#tolomundus_profit_weekly_plantations_errors = yes
+
+}
+
+
+
+#####END OF PLANTATIONS, BEGINNING OF URBAN 
+
+
+Building_profits_quarterly_urban =  {
+
+
+
+if = {
+        limit = {
+            has_building = building_urban_center
+        }
+
+
+    set_variable = {
+        name = building_urban_center_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_urban_center
+                }
+                add = weekly_profit
+            }
+        }
+    }
+
+    change_variable = {
+        name = building_urban_center_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_art_academy
+        }
+
+
+ set_variable = {
+        name = building_art_academy_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_art_academy
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_art_academy_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_power_plant
+        }
+
+
+
+set_variable = {
+        name = building_power_plant_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_power_plant
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_power_plant_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+
+
+#tolomundus_profit_weekly_urban_errors = yes
+
+}
+#END OF URBAN, BEGINNING OF OTHER RESOURCES 
+
+
+Building_profits_quarterly_other_resources =  {
+
+
+if = {
+        limit = {
+            has_building = building_logging_camp
+        }
+
+
+set_variable = {
+        name = building_logging_camp_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_logging_camp
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_logging_camp_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_rubber_plantation
+        }
+
+
+set_variable = {
+        name = building_rubber_plantation_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_rubber_plantation
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name = building_rubber_plantation_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_fishing_wharf
+        }
+
+
+set_variable = {
+        name = building_fishing_wharf_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_fishing_wharf
+                }
+                add = weekly_profit
+            }
+        }
+    }
+      change_variable = {
+        name =  building_fishing_wharf_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_whaling_station
+        }
+
+set_variable = {
+        name = building_whaling_station_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_whaling_station
+                }
+                add = weekly_profit
+            }
+        }
+    }
+
+    change_variable = {
+        name =  building_whaling_station_total_profits_weekly
+        divide = 1000
+       
+   }
+
+ }
+
+ if = {
+        limit = {
+            has_building = building_oil_rig
+        }
+
+set_variable = {
+        name = building_oil_rig_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_oil_rig
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name =  building_oil_rig_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+
+#tolomundus_profit_weekly_other_resources_errors = yes
+
+}
+
+#####END OF OTHER RESOURCES, BEGINNING OF PRIVATE INFRA
+
+
+Building_profits_quarterly_private_infrastructure =  {
+
+
+if = {
+        limit = {
+            has_building = building_port
+        }
+
+
+set_variable = {
+        name = building_port_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_port
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name =  building_port_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_railway
+        }
+
+
+set_variable = {
+        name = building_railway_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_railway
+                }
+                add = weekly_profit
+            }
+        }
+    }
+     change_variable = {
+        name =  building_railway_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+
+    if = {
+        limit = {
+            has_building = building_trade_center
+        }
+
+
+set_variable = {
+        name = building_trade_center_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_trade_center
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name =  building_trade_center_total_profits_weekly
+        divide = 1000
+       
+   }
+    }
+
+    if = {
+        limit = {
+            has_building = building_manor_house
+        }
+
+
+
+set_variable = {
+        name = building_manor_house_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_manor_house
+                }
+                add = weekly_profit
+            }
+        }
+    }
+    change_variable = {
+        name =  building_manor_house_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+if = {
+        limit = {
+            has_building = building_financial_district
+        }
+
+
+
+set_variable = {
+        name = building_financial_district_total_profits_weekly
+        value = {
+            every_scope_building = {
+                limit = {
+                    is_building_type = building_financial_district
+                }
+                add = weekly_profit
+            }
+        }
+    }
+change_variable = {
+        name =  building_financial_district_total_profits_weekly
+        divide = 1000
+       
+   }
+}
+
+
+#tolomundus_profit_weekly_private_infrastructure_errors = yes
+}
+
+
+#######END OF PRIVATE INFRA, BEGINNING OF SUBSISTENCE
+

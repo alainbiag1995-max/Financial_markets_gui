@@ -1,0 +1,168 @@
+﻿Tolomundus_efficiency_invest_mult = { #This dynamic modifier is deactivated for now since it bugged a lot
+
+
+	value = var:Investor_confidence_impact_on_investment_index 
+	}
+
+	
+#For now, all beta values are kinda own guts + chat gpt, but can be more precisely calculated later
+#Beta means if market increases by 1%, by how much my stock increases. There are rough calculations in stock market variation in the code though, plus Beta is not fixed over 1 century and multiple countries so not "academically correct" in mod
+#General idea is to make industrials and cyclycal values much more volatile on your screeen than defensive ones 
+
+Beta_Tooling = {
+	value = 1.5 } 
+
+Beta_Food = {
+	value = 0.8 }
+
+
+Beta_Textile = {
+	value = 1.24 }
+
+Beta_Furniture = {
+	value = 1.35 }
+
+Beta_Glassworks = {
+	value = 1.7 }	#Yeah so this a construction center input starting tech tier 3, that can go off and on, so highly risky
+
+Beta_Paper = {
+	value = 0.65 }  #An admin input mostly
+
+
+Beta_Chemical_plants = {
+	value = 1.65 }  #Not sure about this one but this building type shouldn't be important in stock market anyways
+
+
+Beta_Explosives = {
+	value = 2 } 
+
+
+Beta_Synthetics = {
+	value = 1.85 }   
+
+Beta_Steel = {
+	value = 1.55 }   
+
+Beta_Motor_Industry = {
+	value = 1.85 } 
+
+Beta_Shipyard = {
+	value = 1.65 } 
+
+Beta_Automotive = {
+	value = 2.05 } #In game this good is better than opium for demand stickness, so beta should be very low, but let's say we are in reality
+
+Beta_Electrics = {
+	value = 1.85 }
+
+Beta_Arms_Industry = {
+	value = 1.75 }
+
+Beta_Artillery = {
+	value = 1.75 }
+
+Beta_Munition = {
+	value = 1.75 }
+
+Beta_Coal_mine = {
+	value = 1.15 }
+
+Beta_Iron_mine = {
+	value = 1.2 }
+
+Beta_Lead_mine = {
+	value = 1.25 }
+
+Beta_Sulfur_mine = {
+	value = 1.6 }
+
+Beta_Gold_mine = {
+	value = 0.6 }
+
+Beta_Gold_fields = {
+	value = 1.3 } #These things appear and disappear often ingame
+
+Beta_Urban_center = {
+	value = 1 } #This building serves as a services proxy ingame
+
+Beta_Arts_academy = {
+	value = 1.6 }
+
+Beta_Logging_camp = {
+	value = 1.1 }
+
+Beta_Rubber_plantations = {
+	value = 1.65 } #Tied to the automotive. Pretty sure this Beta is too high for the game if we looked at profit volatility
+
+Beta_Fishing_wharf = {
+	value = 0.75 }
+
+Beta_Whaling_station = {
+	value = 1.05 }
+
+Beta_Oil_rigs = {
+	value = 1.75 }
+
+Beta_Rye_farms = {
+	value = 0.75 }
+
+Beta_Wheat_farms = {
+	value = 0.75 }
+
+Beta_Rice_farms = {
+	value = 0.75 }
+
+Beta_Maize_farms = {
+	value = 0.75 }
+	
+Beta_Millet_farms = {
+	value = 0.75 }
+
+Beta_Livestock_Ranch = {
+	value = 0.75 }
+
+Beta_Vineyards = {
+	value = 1.3 }
+
+Beta_Coffee_plantations = {
+	value = 1.45 }
+
+Beta_Cotton_plantations = {
+	value = 1 }
+
+Beta_Dye_plantations = {
+	value = 1.3 }
+
+Beta_Opium_plantations = {
+	value = 1.3 } #IRL there was a geopolitical factor you won't find here once China Opium war is done
+
+Beta_Tea_plantations = {
+	value = 1.3 }
+
+Beta_Tobacco_plantations = {
+	value = 0.7 }
+
+Beta_Sugar_plantations = {
+	value = 0.75 }
+
+Beta_Banana_plantations = {
+	value = 0.75 }
+
+Beta_Silk_plantations = {
+	value = 1.24 } #Tied to textile
+
+Beta_Manor_house = {
+	value = 0.8 }
+
+Beta_Railways = {
+	value = 2.1} #Chat gpt wants 1 but i want my railway stock volatility
+
+Beta_Port = {
+	value = 1.1}
+
+Beta_Trade_centers = {
+	value = 1.25}
+
+Beta_Financial_districts = {
+	value = 1.65}
+

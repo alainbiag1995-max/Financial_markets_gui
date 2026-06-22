@@ -1,0 +1,1 @@
+﻿gui/financial_markets.gui = finance_panels

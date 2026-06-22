@@ -1,0 +1,140 @@
+﻿
+com_topbar_element_tolomundus_stock_market_in_point = {
+	scope = country
+
+	is_shown = {
+
+		has_variable = Stock_market_variation_value
+		var:Stock_market_in_points > 0
+		
+	
+}
+}
+
+
+
+
+
+
+com_topbar_element_tolomundus_stock_up = {
+	scope = country
+
+	is_shown = {
+
+		has_variable = Stock_market_variation_value
+		var:Stock_market_variation_value > 0
+		
+	
+}
+}
+
+com_topbar_element_tolomundus_stock_down = {
+	scope = country
+
+	is_shown = {
+
+		has_variable = Stock_market_variation_value
+		var:Stock_market_variation_value < 0
+		
+	
+}
+}
+
+
+com_topbar_element_tolomundus_investor_confidence = {
+	scope = country
+
+	is_shown = {
+
+		has_variable = Investor_confidence
+		var:Investor_confidence > 0
+		
+	
+}
+}
+
+
+com_topbar_element_tolomundus_low_volatility = {
+	scope = country
+
+	is_shown = {
+
+		has_variable = Stock_market_variation_value_weekly
+		var:Stock_market_variation_value_weekly < 10
+		var:Stock_market_variation_value_weekly > -10
+		
+	
+}
+}
+
+
+com_topbar_element_tolomundus_stock_market_rally = {
+	scope = country
+
+	is_shown = {
+
+		has_variable = Stock_market_variation_value_weekly
+		var:Stock_market_variation_value_weekly > 10
+		var:Stock_market_variation_value_weekly < 30
+		
+	
+}
+}
+
+
+com_topbar_element_tolomundus_stock_market_bull = {
+	scope = country
+
+	is_shown = {
+
+		has_variable = Stock_market_variation_value_weekly
+		var:Stock_market_variation_value_weekly > 30
+		
+		
+	
+}
+}
+
+com_topbar_element_tolomundus_stock_market_correction = {
+	scope = country
+
+	is_shown = {
+
+		has_variable = Stock_market_variation_value_weekly
+		var:Stock_market_variation_value_weekly < -10
+		var:Stock_market_variation_value_weekly > -30
+		
+		
+	
+}
+}
+
+
+com_topbar_element_tolomundus_stock_market_bear = {
+	scope = country
+
+	is_shown = {
+
+		has_variable = Stock_market_variation_value_weekly
+		var:Stock_market_variation_value_weekly < -30
+		
+		
+		
+	
+}
+}
+
+com_topbar_element_tolomundus_stock_market_vix = {
+	scope = country
+
+	is_shown = {
+
+		has_variable = Vix
+		var:Vix > 0
+		
+		
+		
+	
+}
+}
+

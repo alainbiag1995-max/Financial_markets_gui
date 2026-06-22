@@ -1,0 +1,101 @@
+texticon = {
+  icon = Stock_market_up_arrow
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/Stock_market_up_arrow.dds"
+    fontsize = 85
+  }
+}
+
+texticon = {
+  icon = Stock_market_down_arrow
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/Stock_market_down_arrow.dds"
+    fontsize = 85
+  }
+}
+
+
+texticon = {
+  icon = Stock_market_in_point_topbar
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/stock_market.dds"
+    fontsize = 85
+  }
+}
+
+
+texticon = {
+  icon = Investor_confidence_topbar
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/investor confidence.dds"
+    fontsize = 85
+  }
+}
+
+
+texticon = {
+  icon = Stock_market_low_volatility
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/low_volatility.dds"
+    fontsize = 85
+  }
+}
+
+
+texticon = {
+  icon = Stock_market_rally
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/Stock market rally.dds"
+    fontsize = 85
+  }
+}
+
+texticon = {
+  icon = Stock_market_bull
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/stock market bull market.dds"
+    fontsize = 85
+  }
+}
+
+
+texticon = {
+  icon = Stock_market_correction
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/stock market correction.dds"
+    fontsize = 85
+  }
+}
+
+
+texticon = {
+  icon = Stock_market_bear
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/stock market bear market.dds"
+    fontsize = 85
+  }
+}
+
+
+texticon = {
+  icon = Stock_market_vix
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/VIX.dds"
+    fontsize = 85
+  }
+}
+
+
+
+
+

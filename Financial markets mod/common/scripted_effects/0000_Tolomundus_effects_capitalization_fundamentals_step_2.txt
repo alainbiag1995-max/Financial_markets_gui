@@ -1,0 +1,2336 @@
+﻿Capitalization_fundamentals_industry_tooling_final_step = {
+
+        set_variable = {
+            name =    tooling_target_valuation
+            value = 0 }
+
+
+        change_variable = {
+                name = tooling_target_valuation
+                add = var:tooling_capitalization_fundamentals }
+
+
+if = {
+        limit = {
+                has_variable = tooling_capitalization_fundamentals_last_quarter }
+        
+        set_variable = { 
+                name = Tolomundus_cap_temp
+                value = var:tooling_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = tooling_target_valuation
+                multiply = 0.7 }  #We take 70% of fundamental valuation of this quarter, and 30% of last quarter 
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = tooling_target_valuation
+                add = var:Tolomundus_cap_temp }  
+
+        remove_variable = Tolomundus_cap_temp
+        }
+
+
+if = {
+        limit = {
+                has_variable = tooling_other_fundamentals_temporary_factors } #Tech impact to be coded for example later. Nothing done for now, this variable does not exists
+
+        change_variable = {
+                name = tooling_target_valuation
+                multiply = var:tooling_other_fundamentals_temporary_factors } #This serves as an increase of the target PER without going into PER per building type
+                }
+
+
+             
+}
+
+
+Capitalization_fundamentals_industry_food_final_step = {
+
+        set_variable = {
+            name = Food_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Food_target_valuation
+                add = var:Food_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Food_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Food_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Food_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Food_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Food_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Food_target_valuation
+                multiply = var:Food_other_fundamentals_temporary_factors }
+}
+
+
+}
+
+
+Capitalization_fundamentals_industry_textile_final_step = {
+
+        set_variable = {
+            name = Textile_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Textile_target_valuation
+                add = var:Textile_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Textile_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Textile_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Textile_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Textile_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Textile_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Textile_target_valuation
+                multiply = var:Textile_other_fundamentals_temporary_factors }
+}
+
+
+}
+
+
+Capitalization_fundamentals_industry_furniture_final_step = {
+
+        set_variable = {
+            name = Furniture_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Furniture_target_valuation
+                add = var:Furniture_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Furniture_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Furniture_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Furniture_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Furniture_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Furniture_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Furniture_target_valuation
+                multiply = var:Furniture_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_glassworks_final_step = {
+
+        set_variable = {
+            name = Glassworks_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Glassworks_target_valuation
+                add = var:Glassworks_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Glassworks_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Glassworks_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Glassworks_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Glassworks_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Glassworks_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Glassworks_target_valuation
+                multiply = var:Glassworks_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_paper_final_step = {
+
+        set_variable = {
+            name = Paper_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Paper_target_valuation
+                add = var:Paper_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Paper_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Paper_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Paper_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Paper_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Paper_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Paper_target_valuation
+                multiply = var:Paper_other_fundamentals_temporary_factors }
+}
+
+}
+
+Capitalization_fundamentals_industry_chemical_plants_final_step = {
+
+        set_variable = {
+            name = Chemical_plants_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Chemical_plants_target_valuation
+                add = var:Chemical_plants_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Chemical_plants_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Chemical_plants_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Chemical_plants_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Chemical_plants_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Chemical_plants_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Chemical_plants_target_valuation
+                multiply = var:Chemical_plants_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_explosives_final_step = {
+
+        set_variable = {
+            name = Explosives_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Explosives_target_valuation
+                add = var:Explosives_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Explosives_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Explosives_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Explosives_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Explosives_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Explosives_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Explosives_target_valuation
+                multiply = var:Explosives_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_synthetics_final_step = {
+
+        set_variable = {
+            name = Synthetics_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Synthetics_target_valuation
+                add = var:Synthetics_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Synthetics_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Synthetics_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Synthetics_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Synthetics_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Synthetics_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Synthetics_target_valuation
+                multiply = var:Synthetics_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_steel_final_step = {
+
+        set_variable = {
+            name = Steel_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Steel_target_valuation
+                add = var:Steel_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Steel_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Steel_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Steel_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Steel_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Steel_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Steel_target_valuation
+                multiply = var:Steel_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_motor_industry_final_step = {
+
+        set_variable = {
+            name = Motor_industry_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Motor_industry_target_valuation
+                add = var:Motor_industry_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Motor_industry_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Motor_industry_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Motor_industry_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Motor_industry_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Motor_industry_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Motor_industry_target_valuation
+                multiply = var:Motor_industry_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_shipyard_final_step = {
+
+        set_variable = {
+            name = Shipyard_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Shipyard_target_valuation
+                add = var:Shipyard_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Shipyard_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Shipyard_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Shipyard_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Shipyard_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Shipyard_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Shipyard_target_valuation
+                multiply = var:Shipyard_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_automotive_final_step = {
+
+        set_variable = {
+            name = Automotive_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Automotive_target_valuation
+                add = var:Automotive_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Automotive_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Automotive_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Automotive_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Automotive_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Automotive_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Automotive_target_valuation
+                multiply = var:Automotive_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_electrics_final_step = {
+
+        set_variable = {
+            name = Electrics_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Electrics_target_valuation
+                add = var:Electrics_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Electrics_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Electrics_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Electrics_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Electrics_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Electrics_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Electrics_target_valuation
+                multiply = var:Electrics_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_arms_industry_final_step = {
+
+        set_variable = {
+            name = Arms_industry_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Arms_industry_target_valuation
+                add = var:Arms_industry_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Arms_industry_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Arms_industry_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Arms_industry_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Arms_industry_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Arms_industry_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Arms_industry_target_valuation
+                multiply = var:Arms_industry_other_fundamentals_temporary_factors }
+}
+
+}
+
+Capitalization_fundamentals_industry_artillery_final_step = {
+
+        set_variable = {
+            name = Artillery_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Artillery_target_valuation
+                add = var:Artillery_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Artillery_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Artillery_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Artillery_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Artillery_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Artillery_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Artillery_target_valuation
+                multiply = var:Artillery_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_industry_munition_final_step = {
+
+        set_variable = {
+            name = Munition_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Munition_target_valuation
+                add = var:Munition_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Munition_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Munition_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Munition_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Munition_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Munition_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Munition_target_valuation
+                multiply = var:Munition_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_mining_coal_final_step = {
+
+        set_variable = {
+            name = Coal_mine_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Coal_mine_target_valuation
+                add = var:Coal_mine_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Coal_mine_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Coal_mine_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Coal_mine_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Coal_mine_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Coal_mine_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Coal_mine_target_valuation
+                multiply = var:Coal_mine_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_mining_iron_final_step = {
+
+        set_variable = {
+            name = Iron_mine_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Iron_mine_target_valuation
+                add = var:Iron_mine_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Iron_mine_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Iron_mine_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Iron_mine_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Iron_mine_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Iron_mine_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Iron_mine_target_valuation
+                multiply = var:Iron_mine_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_mining_lead_final_step = {
+
+        set_variable = {
+            name = Lead_mine_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Lead_mine_target_valuation
+                add = var:Lead_mine_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Lead_mine_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Lead_mine_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Lead_mine_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Lead_mine_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Lead_mine_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Lead_mine_target_valuation
+                multiply = var:Lead_mine_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_mining_sulfur_final_step = {
+
+        set_variable = {
+            name = Sulfur_mine_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Sulfur_mine_target_valuation
+                add = var:Sulfur_mine_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Sulfur_mine_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Sulfur_mine_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Sulfur_mine_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Sulfur_mine_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Sulfur_mine_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Sulfur_mine_target_valuation
+                multiply = var:Sulfur_mine_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_mining_gold_final_step = {
+
+        set_variable = {
+            name = Gold_mine_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Gold_mine_target_valuation
+                add = var:Gold_mine_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Gold_mine_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Gold_mine_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Gold_mine_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Gold_mine_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Gold_mine_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Gold_mine_target_valuation
+                multiply = var:Gold_mine_other_fundamentals_temporary_factors }
+}
+
+
+}
+
+
+Capitalization_fundamentals_mining_gold_fields_final_step = {
+
+        set_variable = {
+            name = Gold_fields_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Gold_fields_target_valuation
+                add = var:Gold_fields_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Gold_fields_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Gold_fields_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Gold_fields_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Gold_fields_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Gold_fields_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Gold_fields_target_valuation
+                multiply = var:Gold_fields_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_urban_center_final_step = {
+
+        set_variable = {
+            name = Urban_center_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Urban_center_target_valuation
+                add = var:Urban_center_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Urban_center_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Urban_center_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Urban_center_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Urban_center_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Urban_center_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Urban_center_target_valuation
+                multiply = var:Urban_center_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_arts_academy_final_step = {
+
+        set_variable = {
+            name = Arts_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Arts_target_valuation
+                add = var:Arts_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Arts_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Arts_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Arts_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Arts_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Arts_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Arts_target_valuation
+                multiply = var:Arts_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_power_plants_final_step = {
+
+        set_variable = {
+            name = Power_plants_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Power_plants_target_valuation
+                add = var:Power_plants_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Power_plants_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Power_plants_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Power_plants_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Power_plants_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Power_plants_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Power_plants_target_valuation
+                multiply = var:Power_plants_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_logging_camp_final_step = {
+
+        set_variable = {
+            name = Logging_camps_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Logging_camps_target_valuation
+                add = var:Logging_camps_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Logging_camps_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Logging_camps_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Logging_camps_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Logging_camps_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Logging_camps_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Logging_camps_target_valuation
+                multiply = var:Logging_camps_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_rubber_plantations_final_step = {
+
+        set_variable = {
+            name = Rubber_plantations_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Rubber_plantations_target_valuation
+                add = var:Rubber_plantations_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Rubber_plantations_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Rubber_plantations_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Rubber_plantations_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Rubber_plantations_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Rubber_plantations_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Rubber_plantations_target_valuation
+                multiply = var:Rubber_plantations_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_fishing_wharfs_final_step = {
+
+        set_variable = {
+            name = Fishing_wharfs_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Fishing_wharfs_target_valuation
+                add = var:Fishing_wharfs_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Fishing_wharfs_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Fishing_wharfs_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Fishing_wharfs_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Fishing_wharfs_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Fishing_wharfs_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Fishing_wharfs_target_valuation
+                multiply = var:Fishing_wharfs_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_whaling_stations_final_step = {
+
+        set_variable = {
+            name = Whaling_stations_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Whaling_stations_target_valuation
+                add = var:Whaling_stations_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Whaling_stations_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Whaling_stations_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Whaling_stations_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Whaling_stations_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Whaling_stations_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Whaling_stations_target_valuation
+                multiply = var:Whaling_stations_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_oil_rigs_final_step = {
+
+        set_variable = {
+            name = Oil_rigs_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Oil_rigs_target_valuation
+                add = var:Oil_rigs_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Oil_rigs_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Oil_rigs_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Oil_rigs_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Oil_rigs_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Oil_rigs_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Oil_rigs_target_valuation
+                multiply = var:Oil_rigs_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_agriculture_rye_final_step = {
+
+        set_variable = {
+            name = Rye_farm_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Rye_farm_target_valuation
+                add = var:Rye_farm_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Rye_farm_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Rye_farm_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Rye_farm_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Rye_farm_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Rye_farm_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Rye_farm_target_valuation
+                multiply = var:Rye_farm_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_agriculture_wheat_final_step = {
+
+        set_variable = {
+            name = Wheat_farm_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Wheat_farm_target_valuation
+                add = var:Wheat_farm_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Wheat_farm_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Wheat_farm_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Wheat_farm_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Wheat_farm_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Wheat_farm_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Wheat_farm_target_valuation
+                multiply = var:Wheat_farm_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_agriculture_rice_final_step = {
+
+        set_variable = {
+            name = Rice_farm_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Rice_farm_target_valuation
+                add = var:Rice_farm_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Rice_farm_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Rice_farm_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Rice_farm_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Rice_farm_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Rice_farm_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Rice_farm_target_valuation
+                multiply = var:Rice_farm_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_agriculture_maize_final_step = {
+
+        set_variable = {
+            name = Maize_farm_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Maize_farm_target_valuation
+                add = var:Maize_farm_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Maize_farm_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Maize_farm_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Maize_farm_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Maize_farm_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Maize_farm_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Maize_farm_target_valuation
+                multiply = var:Maize_farm_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_agriculture_millet_final_step = {
+
+        set_variable = {
+            name = Millet_farm_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Millet_farm_target_valuation
+                add = var:Millet_farm_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Millet_farm_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Millet_farm_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Millet_farm_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Millet_farm_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Millet_farm_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Millet_farm_target_valuation
+                multiply = var:Millet_farm_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_agriculture_livestock_final_step = {
+
+        set_variable = {
+            name = Livestock_ranch_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Livestock_ranch_target_valuation
+                add = var:Livestock_ranch_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Livestock_ranch_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Livestock_ranch_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Livestock_ranch_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Livestock_ranch_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Livestock_ranch_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Livestock_ranch_target_valuation
+                multiply = var:Livestock_ranch_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_agriculture_vineyard_final_step = {
+
+        set_variable = {
+            name = Vineyard_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Vineyard_target_valuation
+                add = var:Vineyard_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Vineyard_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Vineyard_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Vineyard_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Vineyard_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Vineyard_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Vineyard_target_valuation
+                multiply = var:Vineyard_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_plantations_coffee_final_step = {
+
+        set_variable = {
+            name = Coffee_plantation_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Coffee_plantation_target_valuation
+                add = var:Coffee_plantation_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Coffee_plantation_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Coffee_plantation_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Coffee_plantation_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Coffee_plantation_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Coffee_plantation_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Coffee_plantation_target_valuation
+                multiply = var:Coffee_plantation_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_plantations_cotton_final_step = {
+
+        set_variable = {
+            name = Cotton_plantation_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Cotton_plantation_target_valuation
+                add = var:Cotton_plantation_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Cotton_plantation_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Cotton_plantation_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Cotton_plantation_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Cotton_plantation_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Cotton_plantation_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Cotton_plantation_target_valuation
+                multiply = var:Cotton_plantation_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_plantations_dye_final_step = {
+
+        set_variable = {
+            name = Dye_plantation_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Dye_plantation_target_valuation
+                add = var:Dye_plantation_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Dye_plantation_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Dye_plantation_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Dye_plantation_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Dye_plantation_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Dye_plantation_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Dye_plantation_target_valuation
+                multiply = var:Dye_plantation_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_plantations_opium_final_step = {
+
+        set_variable = {
+            name = Opium_plantation_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Opium_plantation_target_valuation
+                add = var:Opium_plantation_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Opium_plantation_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Opium_plantation_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Opium_plantation_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Opium_plantation_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Opium_plantation_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Opium_plantation_target_valuation
+                multiply = var:Opium_plantation_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_plantations_tea_final_step = {
+
+        set_variable = {
+            name = Tea_plantation_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Tea_plantation_target_valuation
+                add = var:Tea_plantation_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Tea_plantation_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Tea_plantation_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Tea_plantation_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Tea_plantation_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Tea_plantation_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Tea_plantation_target_valuation
+                multiply = var:Tea_plantation_other_fundamentals_temporary_factors }
+}
+
+}
+
+
+Capitalization_fundamentals_plantations_tobacco_final_step = {
+
+        set_variable = {
+            name = Tobacco_plantation_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Tobacco_plantation_target_valuation
+                add = var:Tobacco_plantation_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Tobacco_plantation_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Tobacco_plantation_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Tobacco_plantation_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Tobacco_plantation_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Tobacco_plantation_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Tobacco_plantation_target_valuation
+                multiply = var:Tobacco_plantation_other_fundamentals_temporary_factors }
+}
+}
+
+
+Capitalization_fundamentals_plantations_sugar_final_step = {
+
+        set_variable = {
+            name = Sugar_plantation_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Sugar_plantation_target_valuation
+                add = var:Sugar_plantation_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Sugar_plantation_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Sugar_plantation_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Sugar_plantation_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Sugar_plantation_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Sugar_plantation_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Sugar_plantation_target_valuation
+                multiply = var:Sugar_plantation_other_fundamentals_temporary_factors }
+}
+}
+
+
+Capitalization_fundamentals_plantations_banana_final_step = {
+
+        set_variable = {
+            name = Banana_plantation_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Banana_plantation_target_valuation
+                add = var:Banana_plantation_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Banana_plantation_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Banana_plantation_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Banana_plantation_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Banana_plantation_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Banana_plantation_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Banana_plantation_target_valuation
+                multiply = var:Banana_plantation_other_fundamentals_temporary_factors }
+}
+}
+
+
+Capitalization_fundamentals_plantations_silk_final_step = {
+
+        set_variable = {
+            name = Silk_plantation_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Silk_plantation_target_valuation
+                add = var:Silk_plantation_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Silk_plantation_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Silk_plantation_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Silk_plantation_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Silk_plantation_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Silk_plantation_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Silk_plantation_target_valuation
+                multiply = var:Silk_plantation_other_fundamentals_temporary_factors }
+}
+}
+
+
+Capitalization_fundamentals_private_infrastructure_port_final_step = {
+
+        set_variable = {
+            name = Port_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Port_target_valuation
+                add = var:Port_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Port_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Port_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Port_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Port_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Port_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Port_target_valuation
+                multiply = var:Port_other_fundamentals_temporary_factors }
+}
+}
+
+
+Capitalization_fundamentals_private_infrastructure_railway_final_step = {
+
+        set_variable = {
+            name = Railway_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Railway_target_valuation
+                add = var:Railway_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Railway_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Railway_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Railway_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Railway_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Railway_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Railway_target_valuation
+                multiply = var:Railway_other_fundamentals_temporary_factors }
+}
+}
+
+
+Capitalization_fundamentals_private_infrastructure_trade_center_final_step = {
+
+        set_variable = {
+            name = Trade_center_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Trade_center_target_valuation
+                add = var:Trade_center_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Trade_center_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Trade_center_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Trade_center_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Trade_center_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Trade_center_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Trade_center_target_valuation
+                multiply = var:Trade_center_other_fundamentals_temporary_factors }
+}
+}
+
+
+Capitalization_fundamentals_private_infrastructure_manor_house_final_step = {
+
+        set_variable = {
+            name = Manor_house_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Manor_house_target_valuation
+                add = var:Manor_house_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Manor_house_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Manor_house_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Manor_house_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Manor_house_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Manor_house_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Manor_house_target_valuation
+                multiply = var:Manor_house_other_fundamentals_temporary_factors }
+}
+}
+
+
+Capitalization_fundamentals_private_infrastructure_financial_district_final_step = {
+
+        set_variable = {
+            name = Financial_district_target_valuation
+            value = 0 }
+
+        change_variable = {
+                name = Financial_district_target_valuation
+                add = var:Financial_district_capitalization_fundamentals }
+
+if = {
+        limit = {
+                has_variable = Financial_district_capitalization_fundamentals_last_quarter }
+
+        set_variable = {
+                name = Tolomundus_cap_temp
+                value = var:Financial_district_capitalization_fundamentals_last_quarter }
+
+        change_variable = {
+                name = Financial_district_target_valuation
+                multiply = 0.7 }
+
+        change_variable = {
+                name = Tolomundus_cap_temp
+                multiply = 0.3 }
+
+        change_variable = {
+                name = Financial_district_target_valuation
+                add = var:Tolomundus_cap_temp }
+
+        remove_variable = Tolomundus_cap_temp
+}
+
+if = {
+        limit = {
+                has_variable = Financial_district_other_fundamentals_temporary_factors }
+
+        change_variable = {
+                name = Financial_district_target_valuation
+                multiply = var:Financial_district_other_fundamentals_temporary_factors }
+}
+}
+

@@ -1,0 +1,24 @@
+﻿Industry_recession_calculation = {
+    set_variable = {
+        name = Industry_recession_impact 
+        value = 0.1 #To be expanded later
+    }
+
+Industry_recession_impact = yes
+
+Tolomundus_effect_recession_errors = yes
+
+} 
+
+
+Industry_recession_impact = {
+
+
+
+  
+  add_modifier = { 
+    name = modifier_tolomundus_industry_recession_6_100
+
+  } 
+
+  } 

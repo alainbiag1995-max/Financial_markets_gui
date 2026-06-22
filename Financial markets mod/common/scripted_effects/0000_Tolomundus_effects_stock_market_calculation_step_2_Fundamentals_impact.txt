@@ -1,0 +1,157 @@
+﻿#Todo: monthly RNG for all building types. If possible, let's do it once for the whole world
+
+
+
+
+
+Stock_market_industry_tooling_fundamentals_weekly = {
+        if = { 
+                limit = {
+                        has_variable = tooling_stock_market_value_in_million }
+        
+                set_variable = { 
+                        name = tooling_value_comparison
+                        value = 0 }
+
+                set_variable = { 
+                        name = Tol_temp_fundamentals
+                        value = 0 }
+                
+                change_variable = {
+                        name = Tol_temp_fundamentals
+                        add = var:tooling_capitalization_fundamentals }
+                
+                change_variable = {
+                        name = Tol_temp_fundamentals
+                        divide = 1000 }
+
+
+        change_variable = {
+                        name = tooling_value_comparison
+                        add = var:Tol_temp_fundamentals }
+                
+                remove_variable = Tol_temp_fundamentals
+
+
+        change_variable = {
+                        name = tooling_value_comparison
+                        divide = var:tooling_stock_market_value_in_million } } #So this is a ratio, equal to 1 if equal
+
+                
+if = { 
+                limit = {
+                      NOT =  { has_variable = tooling_stock_market_value_in_million } }
+        
+                set_variable = { 
+                        name = Stock_value_comparison
+                        value = 0 }
+
+                set_variable = { 
+                        name = Tol_temp_fundamentals
+                        value = 0 }
+                
+                change_variable = {
+                        name = Tol_temp_fundamentals
+                        add = var:tooling_capitalization_fundamentals }
+                
+             
+
+
+        change_variable = {
+                        name = Stock_value_comparison
+                        add = var:Tol_temp_fundamentals }
+                
+                remove_variable = Tol_temp_fundamentals
+
+
+        change_variable = {
+                        name = Stock_value_comparison
+                        divide = var:tooling_stock_market_value } } #So this is a ratio, equal to 1 if equal
+
+        
+
+                if = {
+                        limit = {
+                               
+                                        var:Stock_value_comparison<0.75 } #0.75 for high Beta, 0.8 for the rest
+                        
+                                    
+                        change_variable = { 
+                        name = Stock_value_comparison
+                      add = 0.1 }
+
+                      change_variable = { 
+                        name = Stock_value_comparison
+                     multiply = -1 }
+                              
+
+
+                set_variable = { 
+                        name = Fundamentals_impact_on_stock_tooling
+                        value = 1 }
+
+                change_variable = { 
+                        name = Fundamentals_impact_on_stock_tooling
+                     add = var:Stock_value_comparison }
+
+              
+
+
+                change_variable = { 
+                        name = Fundamentals_impact_on_stock_tooling
+                     divide = 5} #To impact this stock for next 5 trading days
+
+}
+
+ if = {
+                        limit = {
+                               
+                                        var:Stock_value_comparison>1.33 } #1.33 for high beta, 1.25 for the rest
+                        
+                                    
+                        change_variable = { 
+                        name = Stock_value_comparison
+                      add = -0.1 }
+
+                      change_variable = { 
+                        name = Stock_value_comparison
+                     multiply = -1 }
+                              
+
+
+                set_variable = { 
+                        name = Fundamentals_impact_on_stock_tooling
+                        value = 1 }
+
+                change_variable = { 
+                        name = Fundamentals_impact_on_stock_tooling
+                     add = var:Stock_value_comparison }
+
+                
+
+
+                change_variable = { 
+                        name = Fundamentals_impact_on_stock_tooling
+                     divide = 5} #To impact this stock for next 5 trading days
+
+}
+
+
+
+           remove_variable = Stock_value_comparison
+
+           set_variable = {
+          name = Tooling_fundamentals_correction_for_this_number_of_days
+          value = 5 #Inside an on daily, you impact Tooling_stock_variation_from_specific_info by Fundamentals_impact_on_stock. Substract 1 to this variable. Once it reaches 0, you clear this variable AND Fundamentals_impact_on_stock_tooling
+
+
+}
+
+}
+
+
+
+
+
+
+

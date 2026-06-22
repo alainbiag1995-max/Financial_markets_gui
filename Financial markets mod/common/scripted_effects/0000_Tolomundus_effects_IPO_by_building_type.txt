@@ -1,0 +1,2520 @@
+﻿Stock_market_industry_tooling_opening = {
+
+        set_variable = {
+            name =    tooling_stock_market_value
+            value = 0 }
+
+        
+
+        change_variable = {
+                name = tooling_stock_market_value
+                add = var:tooling_capitalization_fundamentals }
+
+
+        change_variable = {
+                name = tooling_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+
+
+
+
+
+}
+    
+
+                set_variable = {
+                        name = tooling_stock_market_value_in_million
+                        value = var:tooling_stock_market_value }
+
+
+                remove_variable = tooling_stock_market_value
+
+
+        change_variable = {
+                name = tooling_stock_market_value_in_million
+                divide = 1000 }
+
+                 change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:tooling_stock_market_value_in_million }
+
+                }
+
+
+
+
+        Stock_market_Food_opening = {
+
+        set_variable = {
+            name =    Food_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Food_stock_market_value
+                add = var:Food_capitalization_fundamentals }
+
+        change_variable = {
+                name = Food_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Food_stock_market_value_in_million
+                        value = var:Food_stock_market_value }
+
+                remove_variable = Food_stock_market_value
+
+                change_variable = {
+                        name = Food_stock_market_value_in_million
+                        divide = 1000 }
+
+                         change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Food_stock_market_value_in_million }
+
+                }
+
+
+
+
+Stock_market_Textile_opening = {
+
+        set_variable = {
+            name =    Textile_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Textile_stock_market_value
+                add = var:Textile_capitalization_fundamentals }
+
+        change_variable = {
+                name = Textile_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Textile_stock_market_value_in_million
+                        value = var:Textile_stock_market_value }
+
+                remove_variable = Textile_stock_market_value
+
+                change_variable = {
+                        name = Textile_stock_market_value_in_million
+                        divide = 1000 }
+
+
+                change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Textile_stock_market_value_in_million }         
+
+                }
+
+
+
+
+Stock_market_Furniture_opening = {
+
+        set_variable = {
+            name =    Furniture_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Furniture_stock_market_value
+                add = var:Furniture_capitalization_fundamentals }
+
+        change_variable = {
+                name = Furniture_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+                 
+
+                set_variable = {
+                        name = Furniture_stock_market_value_in_million
+                        value = var:Furniture_stock_market_value }
+
+                remove_variable = Furniture_stock_market_value
+
+                change_variable = {
+                        name = Furniture_stock_market_value_in_million
+                        divide = 1000 }
+
+                change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Furniture_stock_market_value_in_million }     
+}
+
+
+
+Stock_market_Glassworks_opening = {
+
+        set_variable = {
+            name =    Glassworks_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Glassworks_stock_market_value
+                add = var:Glassworks_capitalization_fundamentals }
+
+        change_variable = {
+                name = Glassworks_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Glassworks_stock_market_value_in_million
+                        value = var:Glassworks_stock_market_value }
+
+                remove_variable = Glassworks_stock_market_value
+
+                change_variable = {
+                        name = Glassworks_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Glassworks_stock_market_value_in_million }     
+
+                }
+
+
+
+
+Stock_market_Paper_opening = {
+
+        set_variable = {
+            name =    Paper_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Paper_stock_market_value
+                add = var:Paper_capitalization_fundamentals }
+
+        change_variable = {
+                name = Paper_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Paper_stock_market_value_in_million
+                        value = var:Paper_stock_market_value }
+
+                remove_variable = Paper_stock_market_value
+
+                change_variable = {
+                        name = Paper_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Paper_stock_market_value_in_million }  
+                }
+
+
+
+
+Stock_market_Chemical_plants_opening = {
+
+        set_variable = {
+            name =    Chemical_plants_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Chemical_plants_stock_market_value
+                add = var:Chemical_plants_capitalization_fundamentals }
+
+        change_variable = {
+                name = Chemical_plants_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+        
+
+                set_variable = {
+                        name = Chemical_plants_stock_market_value_in_million
+                        value = var:Chemical_plants_stock_market_value }
+
+                remove_variable = Chemical_plants_stock_market_value
+
+                change_variable = {
+                        name = Chemical_plants_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Chemical_plants_stock_market_value_in_million }  
+                }
+
+
+
+
+Stock_market_Explosives_opening = {
+
+        set_variable = {
+            name =    Explosives_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Explosives_stock_market_value
+                add = var:Explosives_capitalization_fundamentals }
+
+        change_variable = {
+                name = Explosives_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+     
+
+                set_variable = {
+                        name = Explosives_stock_market_value_in_million
+                        value = var:Explosives_stock_market_value }
+
+                remove_variable = Explosives_stock_market_value
+
+                change_variable = {
+                        name = Explosives_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Explosives_stock_market_value_in_million }  
+                }
+
+
+
+
+Stock_market_Synthetics_opening = {
+
+        set_variable = {
+            name =    Synthetics_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Synthetics_stock_market_value
+                add = var:Synthetics_capitalization_fundamentals }
+
+        change_variable = {
+                name = Synthetics_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Synthetics_stock_market_value_in_million
+                        value = var:Synthetics_stock_market_value }
+
+                remove_variable = Synthetics_stock_market_value
+
+                change_variable = {
+                        name = Synthetics_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Synthetics_stock_market_value_in_million }  
+                }
+
+
+
+
+Stock_market_Steel_opening = {
+
+        set_variable = {
+            name =    Steel_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Steel_stock_market_value
+                add = var:Steel_capitalization_fundamentals }
+
+        change_variable = {
+                name = Steel_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+                set_variable = {
+                        name = Steel_stock_market_value_in_million
+                        value = var:Steel_stock_market_value }
+
+                remove_variable = Steel_stock_market_value
+
+                change_variable = {
+                        name = Steel_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Steel_stock_market_value_in_million }  
+                }
+
+
+
+
+Stock_market_Motor_industry_opening = {
+
+        set_variable = {
+            name =    Motor_industry_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Motor_industry_stock_market_value
+                add = var:Motor_industry_capitalization_fundamentals }
+
+        change_variable = {
+                name = Motor_industry_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Motor_industry_stock_market_value_in_million
+                        value = var:Motor_industry_stock_market_value }
+
+                remove_variable = Motor_industry_stock_market_value
+
+                change_variable = {
+                        name = Motor_industry_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Motor_industry_stock_market_value_in_million }  
+                }
+
+
+
+
+Stock_market_Shipyard_opening = {
+
+        set_variable = {
+            name =    Shipyard_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Shipyard_stock_market_value
+                add = var:Shipyard_capitalization_fundamentals }
+
+        change_variable = {
+                name = Shipyard_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Shipyard_stock_market_value_in_million
+                        value = var:Shipyard_stock_market_value }
+
+                remove_variable = Shipyard_stock_market_value
+
+                change_variable = {
+                        name = Shipyard_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Shipyard_stock_market_value_in_million }  
+                }
+
+
+
+Stock_market_Automotive_opening = {
+
+        set_variable = {
+            name =    Automotive_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Automotive_stock_market_value
+                add = var:Automotive_capitalization_fundamentals }
+
+        change_variable = {
+                name = Automotive_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+                set_variable = {
+                        name = Automotive_stock_market_value_in_million
+                        value = var:Automotive_stock_market_value }
+
+                remove_variable = Automotive_stock_market_value
+
+                change_variable = {
+                        name = Automotive_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Automotive_stock_market_value_in_million }  
+                }
+
+
+
+
+Stock_market_Electrics_opening = {
+
+        set_variable = {
+            name =    Electrics_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Electrics_stock_market_value
+                add = var:Electrics_capitalization_fundamentals }
+
+        change_variable = {
+                name = Electrics_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Electrics_stock_market_value_in_million
+                        value = var:Electrics_stock_market_value }
+
+                remove_variable = Electrics_stock_market_value
+
+                change_variable = {
+                        name = Electrics_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Electrics_stock_market_value_in_million }  
+                }
+
+
+
+
+Stock_market_Arms_industry_opening = {
+
+        set_variable = {
+            name =    Arms_industry_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Arms_industry_stock_market_value
+                add = var:Arms_industry_capitalization_fundamentals }
+
+        change_variable = {
+                name = Arms_industry_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+        
+
+                set_variable = {
+                        name = Arms_industry_stock_market_value_in_million
+                        value = var:Arms_industry_stock_market_value }
+
+                remove_variable = Arms_industry_stock_market_value
+
+                change_variable = {
+                        name = Arms_industry_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Arms_industry_stock_market_value_in_million}  
+                }
+
+
+
+
+Stock_market_Artillery_opening = {
+
+        set_variable = {
+            name =    Artillery_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Artillery_stock_market_value
+                add = var:Artillery_capitalization_fundamentals }
+
+        change_variable = {
+                name = Artillery_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Artillery_stock_market_value_in_million
+                        value = var:Artillery_stock_market_value }
+
+                remove_variable = Artillery_stock_market_value
+
+                change_variable = {
+                        name = Artillery_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Artillery_stock_market_value_in_million}  
+                }
+
+
+
+
+Stock_market_Munition_opening = {
+
+        set_variable = {
+            name =    Munition_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Munition_stock_market_value
+                add = var:Munition_capitalization_fundamentals }
+
+        change_variable = {
+                name = Munition_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+        
+
+                set_variable = {
+                        name = Munition_stock_market_value_in_million
+                        value = var:Munition_stock_market_value }
+
+                remove_variable = Munition_stock_market_value
+
+                change_variable = {
+                        name = Munition_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Munition_stock_market_value_in_million}  
+                }
+
+
+
+
+Stock_market_Coal_mine_opening = {
+
+        set_variable = {
+            name =    Coal_mine_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Coal_mine_stock_market_value
+                add = var:Coal_mine_capitalization_fundamentals }
+
+        change_variable = {
+                name = Coal_mine_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Coal_mine_stock_market_value_in_million
+                        value = var:Coal_mine_stock_market_value }
+
+                remove_variable = Coal_mine_stock_market_value
+
+                change_variable = {
+                        name = Coal_mine_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Coal_mine_stock_market_value_in_million}  
+                }
+
+
+
+
+Stock_market_Iron_mine_opening = {
+
+        set_variable = {
+            name =    Iron_mine_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Iron_mine_stock_market_value
+                add = var:Iron_mine_capitalization_fundamentals }
+
+        change_variable = {
+                name = Iron_mine_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+        
+
+                set_variable = {
+                        name = Iron_mine_stock_market_value_in_million
+                        value = var:Iron_mine_stock_market_value }
+
+                remove_variable = Iron_mine_stock_market_value
+
+                change_variable = {
+                        name = Iron_mine_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Iron_mine_stock_market_value_in_million}  
+                }
+
+
+
+
+Stock_market_Lead_mine_opening = {
+
+        set_variable = {
+            name =    Lead_mine_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Lead_mine_stock_market_value
+                add = var:Lead_mine_capitalization_fundamentals }
+
+        change_variable = {
+                name = Lead_mine_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Lead_mine_stock_market_value_in_million
+                        value = var:Lead_mine_stock_market_value }
+
+                remove_variable = Lead_mine_stock_market_value
+
+                change_variable = {
+                        name = Lead_mine_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Lead_mine_stock_market_value_in_million}  
+                }
+
+
+
+
+Stock_market_Sulfur_mine_opening = {
+
+        set_variable = {
+            name =    Sulfur_mine_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Sulfur_mine_stock_market_value
+                add = var:Sulfur_mine_capitalization_fundamentals }
+
+        change_variable = {
+                name = Sulfur_mine_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+     
+
+                set_variable = {
+                        name = Sulfur_mine_stock_market_value_in_million
+                        value = var:Sulfur_mine_stock_market_value }
+
+                remove_variable = Sulfur_mine_stock_market_value
+
+                change_variable = {
+                        name = Sulfur_mine_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Sulfur_mine_stock_market_value_in_million}  
+                }
+
+
+
+
+Stock_market_Gold_mine_opening = {
+
+        set_variable = {
+            name =    Gold_mine_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Gold_mine_stock_market_value
+                add = var:Gold_mine_capitalization_fundamentals }
+
+        change_variable = {
+                name = Gold_mine_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Gold_mine_stock_market_value_in_million
+                        value = var:Gold_mine_stock_market_value }
+
+                remove_variable = Gold_mine_stock_market_value
+
+                change_variable = {
+                        name = Gold_mine_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Gold_mine_stock_market_value_in_million}  
+                }
+
+
+
+
+Stock_market_Gold_fields_opening = {
+
+        set_variable = {
+            name =    Gold_fields_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Gold_fields_stock_market_value
+                add = var:Gold_fields_capitalization_fundamentals }
+
+        change_variable = {
+                name = Gold_fields_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Gold_fields_stock_market_value_in_million
+                        value = var:Gold_fields_stock_market_value }
+
+                remove_variable = Gold_fields_stock_market_value
+
+                change_variable = {
+                        name = Gold_fields_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Gold_fields_stock_market_value_in_million}  
+                }
+
+
+
+
+Stock_market_Urban_center_opening = {
+
+        set_variable = {
+            name =    Urban_center_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Urban_center_stock_market_value
+                add = var:Urban_center_capitalization_fundamentals }
+
+        change_variable = {
+                name = Urban_center_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Urban_center_stock_market_value_in_million
+                        value = var:Urban_center_stock_market_value }
+
+                remove_variable = Urban_center_stock_market_value
+
+                change_variable = {
+                        name = Urban_center_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Urban_center_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Arts_opening = {
+
+        set_variable = {
+            name =    Arts_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Arts_stock_market_value
+                add = var:Arts_capitalization_fundamentals }
+
+        change_variable = {
+                name = Arts_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Arts_stock_market_value_in_million
+                        value = var:Arts_stock_market_value }
+
+                remove_variable = Arts_stock_market_value
+
+                change_variable = {
+                        name = Arts_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Arts_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Power_plants_opening = {
+
+        set_variable = {
+            name =    Power_plants_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Power_plants_stock_market_value
+                add = var:Power_plants_capitalization_fundamentals }
+
+        change_variable = {
+                name = Power_plants_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Power_plants_stock_market_value_in_million
+                        value = var:Power_plants_stock_market_value }
+
+                remove_variable = Power_plants_stock_market_value
+
+                change_variable = {
+                        name = Power_plants_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Power_plants_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Logging_camps_opening = {
+
+        set_variable = {
+            name =    Logging_camps_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Logging_camps_stock_market_value
+                add = var:Logging_camps_capitalization_fundamentals }
+
+        change_variable = {
+                name = Logging_camps_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Logging_camps_stock_market_value_in_million
+                        value = var:Logging_camps_stock_market_value }
+
+                remove_variable = Logging_camps_stock_market_value
+
+                change_variable = {
+                        name = Logging_camps_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Logging_camps_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Rubber_plantations_opening = {
+
+        set_variable = {
+            name =    Rubber_plantations_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Rubber_plantations_stock_market_value
+                add = var:Rubber_plantations_capitalization_fundamentals }
+
+        change_variable = {
+                name = Rubber_plantations_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Rubber_plantations_stock_market_value_in_million
+                        value = var:Rubber_plantations_stock_market_value }
+
+                remove_variable = Rubber_plantations_stock_market_value
+
+                change_variable = {
+                        name = Rubber_plantations_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Rubber_plantations_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Fishing_wharfs_opening = {
+
+        set_variable = {
+            name =    Fishing_wharfs_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Fishing_wharfs_stock_market_value
+                add = var:Fishing_wharfs_capitalization_fundamentals }
+
+        change_variable = {
+                name = Fishing_wharfs_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+     
+
+                set_variable = {
+                        name = Fishing_wharfs_stock_market_value_in_million
+                        value = var:Fishing_wharfs_stock_market_value }
+
+                remove_variable = Fishing_wharfs_stock_market_value
+
+                change_variable = {
+                        name = Fishing_wharfs_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Fishing_wharfs_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Whaling_stations_opening = {
+
+        set_variable = {
+            name =    Whaling_stations_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Whaling_stations_stock_market_value
+                add = var:Whaling_stations_capitalization_fundamentals }
+
+        change_variable = {
+                name = Whaling_stations_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Whaling_stations_stock_market_value_in_million
+                        value = var:Whaling_stations_stock_market_value }
+
+                remove_variable = Whaling_stations_stock_market_value
+
+                change_variable = {
+                        name = Whaling_stations_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Whaling_stations_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Oil_rigs_opening = {
+
+        set_variable = {
+            name =    Oil_rigs_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Oil_rigs_stock_market_value
+                add = var:Oil_rigs_capitalization_fundamentals }
+
+        change_variable = {
+                name = Oil_rigs_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Oil_rigs_stock_market_value_in_million
+                        value = var:Oil_rigs_stock_market_value }
+
+                remove_variable = Oil_rigs_stock_market_value
+
+                change_variable = {
+                        name = Oil_rigs_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Oil_rigs_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Rye_farm_opening = {
+
+        set_variable = {
+            name =    Rye_farm_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Rye_farm_stock_market_value
+                add = var:Rye_farm_capitalization_fundamentals }
+
+        change_variable = {
+                name = Rye_farm_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+   
+                set_variable = {
+                        name = Rye_farm_stock_market_value_in_million
+                        value = var:Rye_farm_stock_market_value }
+
+                remove_variable = Rye_farm_stock_market_value
+
+                change_variable = {
+                        name = Rye_farm_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Rye_farm_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Wheat_farm_opening = {
+
+        set_variable = {
+            name =    Wheat_farm_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Wheat_farm_stock_market_value
+                add = var:Wheat_farm_capitalization_fundamentals }
+
+        change_variable = {
+                name = Wheat_farm_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+                set_variable = {
+                        name = Wheat_farm_stock_market_value_in_million
+                        value = var:Wheat_farm_stock_market_value }
+
+                remove_variable = Wheat_farm_stock_market_value
+
+                change_variable = {
+                        name = Wheat_farm_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Wheat_farm_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Rice_farm_opening = {
+
+        set_variable = {
+            name =    Rice_farm_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Rice_farm_stock_market_value
+                add = var:Rice_farm_capitalization_fundamentals }
+
+        change_variable = {
+                name = Rice_farm_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Rice_farm_stock_market_value_in_million
+                        value = var:Rice_farm_stock_market_value }
+
+                remove_variable = Rice_farm_stock_market_value
+
+                change_variable = {
+                        name = Rice_farm_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Rice_farm_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Maize_farm_opening = {
+
+        set_variable = {
+            name =    Maize_farm_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Maize_farm_stock_market_value
+                add = var:Maize_farm_capitalization_fundamentals }
+
+        change_variable = {
+                name = Maize_farm_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Maize_farm_stock_market_value_in_million
+                        value = var:Maize_farm_stock_market_value }
+
+                remove_variable = Maize_farm_stock_market_value
+
+                change_variable = {
+                        name = Maize_farm_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Maize_farm_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Millet_farm_opening = {
+
+        set_variable = {
+            name =    Millet_farm_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Millet_farm_stock_market_value
+                add = var:Millet_farm_capitalization_fundamentals }
+
+        change_variable = {
+                name = Millet_farm_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+    
+
+                set_variable = {
+                        name = Millet_farm_stock_market_value_in_million
+                        value = var:Millet_farm_stock_market_value }
+
+                remove_variable = Millet_farm_stock_market_value
+
+                change_variable = {
+                        name = Millet_farm_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Millet_farm_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Livestock_ranch_opening = {
+
+        set_variable = {
+            name =    Livestock_ranch_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Livestock_ranch_stock_market_value
+                add = var:Livestock_ranch_capitalization_fundamentals }
+
+        change_variable = {
+                name = Livestock_ranch_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Livestock_ranch_stock_market_value_in_million
+                        value = var:Livestock_ranch_stock_market_value }
+
+                remove_variable = Livestock_ranch_stock_market_value
+
+                change_variable = {
+                        name = Livestock_ranch_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Livestock_ranch_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Vineyard_opening = {
+
+        set_variable = {
+            name =    Vineyard_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Vineyard_stock_market_value
+                add = var:Vineyard_capitalization_fundamentals }
+
+        change_variable = {
+                name = Vineyard_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Vineyard_stock_market_value_in_million
+                        value = var:Vineyard_stock_market_value }
+
+                remove_variable = Vineyard_stock_market_value
+
+                change_variable = {
+                        name = Vineyard_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Vineyard_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Coffee_plantation_opening = {
+
+        set_variable = {
+            name =    Coffee_plantation_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Coffee_plantation_stock_market_value
+                add = var:Coffee_plantation_capitalization_fundamentals }
+
+        change_variable = {
+                name = Coffee_plantation_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+        
+                set_variable = {
+                        name = Coffee_plantation_stock_market_value_in_million
+                        value = var:Coffee_plantation_stock_market_value }
+
+                remove_variable = Coffee_plantation_stock_market_value
+
+                change_variable = {
+                        name = Coffee_plantation_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Coffee_plantation_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Cotton_plantation_opening = {
+
+        set_variable = {
+            name =    Cotton_plantation_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Cotton_plantation_stock_market_value
+                add = var:Cotton_plantation_capitalization_fundamentals }
+
+        change_variable = {
+                name = Cotton_plantation_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+        
+
+                set_variable = {
+                        name = Cotton_plantation_stock_market_value_in_million
+                        value = var:Cotton_plantation_stock_market_value }
+
+                remove_variable = Cotton_plantation_stock_market_value
+
+                change_variable = {
+                        name = Cotton_plantation_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Cotton_plantation_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Dye_plantation_opening = {
+
+        set_variable = {
+            name =    Dye_plantation_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Dye_plantation_stock_market_value
+                add = var:Dye_plantation_capitalization_fundamentals }
+
+        change_variable = {
+                name = Dye_plantation_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+        
+
+                set_variable = {
+                        name = Dye_plantation_stock_market_value_in_million
+                        value = var:Dye_plantation_stock_market_value }
+
+                remove_variable = Dye_plantation_stock_market_value
+
+                change_variable = {
+                        name = Dye_plantation_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Dye_plantation_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Opium_plantation_opening = {
+
+        set_variable = {
+            name =    Opium_plantation_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Opium_plantation_stock_market_value
+                add = var:Opium_plantation_capitalization_fundamentals }
+
+        change_variable = {
+                name = Opium_plantation_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Opium_plantation_stock_market_value_in_million
+                        value = var:Opium_plantation_stock_market_value }
+
+                remove_variable = Opium_plantation_stock_market_value
+
+                change_variable = {
+                        name = Opium_plantation_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Opium_plantation_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Tea_plantation_opening = {
+
+        set_variable = {
+            name =    Tea_plantation_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Tea_plantation_stock_market_value
+                add = var:Tea_plantation_capitalization_fundamentals }
+
+        change_variable = {
+                name = Tea_plantation_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+                set_variable = {
+                        name = Tea_plantation_stock_market_value_in_million
+                        value = var:Tea_plantation_stock_market_value }
+
+                remove_variable = Tea_plantation_stock_market_value
+
+                change_variable = {
+                        name = Tea_plantation_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Tea_plantation_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Tobacco_plantation_opening = {
+
+        set_variable = {
+            name =    Tobacco_plantation_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Tobacco_plantation_stock_market_value
+                add = var:Tobacco_plantation_capitalization_fundamentals }
+
+        change_variable = {
+                name = Tobacco_plantation_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Tobacco_plantation_stock_market_value_in_million
+                        value = var:Tobacco_plantation_stock_market_value }
+
+                remove_variable = Tobacco_plantation_stock_market_value
+
+                change_variable = {
+                        name = Tobacco_plantation_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Tobacco_plantation_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Sugar_plantation_opening = {
+
+        set_variable = {
+            name =    Sugar_plantation_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Sugar_plantation_stock_market_value
+                add = var:Sugar_plantation_capitalization_fundamentals }
+
+        change_variable = {
+                name = Sugar_plantation_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+        
+
+                set_variable = {
+                        name = Sugar_plantation_stock_market_value_in_million
+                        value = var:Sugar_plantation_stock_market_value }
+
+                remove_variable = Sugar_plantation_stock_market_value
+
+                change_variable = {
+                        name = Sugar_plantation_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Sugar_plantation_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Banana_plantation_opening = {
+
+        set_variable = {
+            name =    Banana_plantation_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Banana_plantation_stock_market_value
+                add = var:Banana_plantation_capitalization_fundamentals }
+
+        change_variable = {
+                name = Banana_plantation_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+                set_variable = {
+                        name = Banana_plantation_stock_market_value_in_million
+                        value = var:Banana_plantation_stock_market_value }
+
+                remove_variable = Banana_plantation_stock_market_value
+
+                change_variable = {
+                        name = Banana_plantation_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Banana_plantation_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Silk_plantation_opening = {
+
+        set_variable = {
+            name =    Silk_plantation_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Silk_plantation_stock_market_value
+                add = var:Silk_plantation_capitalization_fundamentals }
+
+        change_variable = {
+                name = Silk_plantation_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Silk_plantation_stock_market_value_in_million
+                        value = var:Silk_plantation_stock_market_value }
+
+                remove_variable = Silk_plantation_stock_market_value
+
+                change_variable = {
+                        name = Silk_plantation_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Silk_plantation_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Port_opening = {
+
+        set_variable = {
+            name =    Port_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Port_stock_market_value
+                add = var:Port_capitalization_fundamentals }
+
+        change_variable = {
+                name = Port_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Port_stock_market_value_in_million
+                        value = var:Port_stock_market_value }
+
+                remove_variable = Port_stock_market_value
+
+                change_variable = {
+                        name = Port_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Port_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Railway_opening = {
+
+        set_variable = {
+            name =    Railway_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Railway_stock_market_value
+                add = var:Railway_capitalization_fundamentals }
+
+        change_variable = {
+                name = Railway_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Railway_stock_market_value_in_million
+                        value = var:Railway_stock_market_value }
+
+                remove_variable = Railway_stock_market_value
+
+                change_variable = {
+                        name = Railway_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Railway_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Trade_center_opening = {
+
+        set_variable = {
+            name =    Trade_center_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Trade_center_stock_market_value
+                add = var:Trade_center_capitalization_fundamentals }
+
+        change_variable = {
+                name = Trade_center_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+       
+
+                set_variable = {
+                        name = Trade_center_stock_market_value_in_million
+                        value = var:Trade_center_stock_market_value }
+
+                remove_variable = Trade_center_stock_market_value
+
+                change_variable = {
+                        name = Trade_center_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Trade_center_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Manor_house_opening = {
+
+        set_variable = {
+            name =    Manor_house_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Manor_house_stock_market_value
+                add = var:Manor_house_capitalization_fundamentals }
+
+        change_variable = {
+                name = Manor_house_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+      
+
+                set_variable = {
+                        name = Manor_house_stock_market_value_in_million
+                        value = var:Manor_house_stock_market_value }
+
+                remove_variable = Manor_house_stock_market_value
+
+                change_variable = {
+                        name = Manor_house_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Manor_house_stock_market_value_in_million} 
+                }
+
+
+
+
+Stock_market_Financial_district_opening = {
+
+        set_variable = {
+            name =    Financial_district_stock_market_value
+            value = 0 }
+
+        change_variable = {
+                name = Financial_district_stock_market_value
+                add = var:Financial_district_capitalization_fundamentals }
+
+        change_variable = {
+                name = Financial_district_stock_market_value
+                multiply = { fixed_range = {
+                min = 0.9
+                max = 1.1
+            }
+             }
+
+}
+        
+
+                set_variable = {
+                        name = Financial_district_stock_market_value_in_million
+                        value = var:Financial_district_stock_market_value }
+
+                remove_variable = Financial_district_stock_market_value
+
+                change_variable = {
+                        name = Financial_district_stock_market_value_in_million
+                        divide = 1000 }
+change_variable = {
+                name = Stock_market_total_capitalization
+                add = var:Financial_district_stock_market_value_in_million} 
+                }
+
+
+
+Stock_market_Total_capitalization_full_calculation_initialization = {
+
+        set_variable = {
+            name =    Stock_market_total_capitalization #In million
+            value = 0 } 
+            
+            
+            
+       if = { 
+                        limit = {
+                                 has_building = building_tooling_workshop
+                        }     
+            
+            Stock_market_industry_tooling_opening = yes
+            
+            }
+
+              if = { 
+                        limit = {
+                                 has_building = building_food_industry
+                        }     
+            
+                Stock_market_Food_opening = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building = building_textile_mill
+                        }     
+            
+                Stock_market_Textile_opening = yes
+            
+            }
+
+
+ if = { 
+                        limit = {
+                                 has_building = building_furniture_manufactory
+                        }     
+            
+                Stock_market_Furniture_opening = yes
+            
+            }
+
+
+ if = { 
+                        limit = {
+                                 has_building = building_glassworks
+                        }     
+            
+                Stock_market_Glassworks_opening = yes
+            
+            }
+
+ if = { 
+                        limit = {
+                                 has_building = building_paper_mill
+                        }     
+            
+                Stock_market_Paper_opening = yes
+            
+            }
+
+
+if = { 
+                        limit = {
+                                 has_building = building_chemical_plant
+                        }     
+            
+               Stock_market_Chemical_plants_opening = yes
+            
+            }
+      if = { 
+                        limit = {
+                                 has_building = building_explosives_factory
+                        }     
+            
+               Stock_market_Explosives_opening = yes
+            
+            }
+
+              if = { 
+                        limit = {
+                                 has_building = building_synthetics_plant
+                        }     
+            
+              Stock_market_Synthetics_opening = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building = building_steel_mill
+                        }     
+            
+             Stock_market_Steel_opening  = yes
+            
+            }
+       if = { 
+                        limit = {
+                                 has_building = building_motor_industry
+                        }     
+            
+             Stock_market_Motor_industry_opening  = yes
+            
+            }
+
+
+              if = { 
+                        limit = {
+                                 has_building = building_shipyard
+                        }     
+            
+             Stock_market_Shipyard_opening  = yes
+            
+            }
+      if = { 
+                        limit = {
+                                 has_building = building_automotive_industry
+                        }     
+            
+            Stock_market_Automotive_opening   = yes
+            
+            }
+
+              if = { 
+                        limit = {
+                                 has_building = building_electrics_industry
+                        }     
+            
+           Stock_market_Electrics_opening    = yes
+            
+            }
+       if = { 
+                        limit = {
+                                 has_building = building_arms_industry
+                        }     
+            
+          Stock_market_Arms_industry_opening    = yes
+            
+            }
+      
+       if = { 
+                        limit = {
+                                 has_building = building_artillery_foundry
+                        }     
+            
+          Stock_market_Artillery_opening    = yes
+            
+            }
+        if = { 
+                        limit = {
+                                 has_building = building_munition_plant
+                        }     
+            
+         Stock_market_Munition_opening    = yes
+            
+            }
+       if = { 
+                        limit = {
+                                 has_building = building_coal_mine
+                        }     
+            
+         Stock_market_Coal_mine_opening     = yes
+            
+            }
+        if = { 
+                        limit = {
+                                 has_building = building_iron_mine
+                        }     
+            
+        Stock_market_Iron_mine_opening     = yes
+            
+            }
+       if = { 
+                        limit = {
+                                 has_building = building_lead_mine
+                        }     
+            
+       Stock_market_Lead_mine_opening    = yes
+            
+            }
+        if = { 
+                        limit = {
+                                 has_building = building_sulfur_mine
+                        }     
+            
+       
+Stock_market_Sulfur_mine_opening     = yes
+            
+            }
+      if = { 
+                        limit = {
+                                 has_building = building_gold_mine
+                        }     
+            
+       
+Stock_market_Gold_mine_opening      = yes
+            
+            }
+        if = { 
+                        limit = {
+                                 has_building = building_gold_field
+                        }     
+            
+       
+Stock_market_Gold_fields_opening      = yes
+            
+            }
+      if = { 
+                        limit = {
+                                 has_building = building_urban_center
+                        }     
+            
+       
+Stock_market_Urban_center_opening      = yes
+            
+            }
+
+               if = { 
+                        limit = {
+                                 has_building = building_art_academy
+                        }     
+            
+       
+Stock_market_Arts_opening      = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building = building_power_plant
+                        }     
+            
+       
+Stock_market_Power_plants_opening      = yes
+            
+            }
+
+            
+
+            if = { 
+                        limit = {
+                                 has_building = building_logging_camp
+                        }     
+            
+       
+Stock_market_Logging_camps_opening       = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building = building_rubber_plantation
+                        }     
+            
+       
+Stock_market_Rubber_plantations_opening      = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building = building_fishing_wharf
+                        }     
+            
+       
+Stock_market_Fishing_wharfs_opening      = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building = building_whaling_station
+                        }     
+            
+       
+Stock_market_Whaling_stations_opening      = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building = building_oil_rig
+                        }     
+            
+       
+Stock_market_Oil_rigs_opening     = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building = building_rye_farm
+                        }     
+            
+       
+Stock_market_Rye_farm_opening      = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building = building_wheat_farm
+                        }     
+            
+       
+
+Stock_market_Wheat_farm_opening       = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building = building_rice_farm
+                        }     
+            
+       
+
+Stock_market_Rice_farm_opening       = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building = building_maize_farm
+                        }     
+            
+       
+
+Stock_market_Maize_farm_opening       = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building = building_millet_farm
+                        }     
+            
+       
+
+Stock_market_Millet_farm_opening       = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building = building_livestock_ranch
+                        }     
+            
+       
+
+Stock_market_Livestock_ranch_opening       = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building = building_vineyard
+                        }     
+            
+       
+
+Stock_market_Vineyard_opening        = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building = building_coffee_plantation
+                        }     
+            
+       
+
+Stock_market_Coffee_plantation_opening       = yes
+            
+            }
+
+
+             if = { 
+                        limit = {
+                                 has_building =  building_cotton_plantation
+                        }     
+            
+       
+
+Stock_market_Cotton_plantation_opening       = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building =  building_dye_plantation
+                        }     
+            
+       
+
+Stock_market_Dye_plantation_opening        = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building = building_opium_plantation
+                        }     
+            
+       
+
+
+Stock_market_Opium_plantation_opening        = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building = building_tea_plantation
+                        }     
+            
+       
+
+
+Stock_market_Tea_plantation_opening       = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building = building_tobacco_plantation
+                        }     
+            
+       
+
+
+Stock_market_Tobacco_plantation_opening       = yes
+            
+            }
+
+              if = { 
+                        limit = {
+                                 has_building = building_sugar_plantation
+                        }     
+            
+       
+
+
+Stock_market_Sugar_plantation_opening      = yes
+            
+            }
+
+
+            if = { 
+                        limit = {
+                                 has_building = building_banana_plantation
+                        }     
+            
+       
+
+
+Stock_market_Banana_plantation_opening      = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building = building_silk_plantation
+                        }     
+            
+       
+
+
+Stock_market_Silk_plantation_opening       = yes
+            
+            }
+
+             if = { 
+                        limit = {
+                                 has_building =  building_port
+                        }     
+            
+       
+
+
+Stock_market_Port_opening      = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building =   building_railway
+                        }     
+            
+       
+
+
+Stock_market_Railway_opening     = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building =   building_trade_center
+                        }     
+            
+       
+
+
+Stock_market_Trade_center_opening     = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building =   building_manor_house
+                        }     
+            
+       
+
+
+Stock_market_Manor_house_opening    = yes
+            
+            }
+
+            if = { 
+                        limit = {
+                                 has_building =   building_financial_district
+                        }     
+            
+       
+
+
+Stock_market_Financial_district_opening    = yes
+            
+            }  }

@@ -1,0 +1,68 @@
+﻿tolomundus_test = {
+
+	# Original mod values restored.
+	# The original prototype is hardcoded on France, so the Budget STOCK section
+	# now reads the same country variables as the Topbar stocks mod.
+	
+	every_country = {
+	
+	
+	
+		set_variable = {
+			name = Stock_market_variation_value
+			value = -1.2
+		}
+
+		set_variable = {
+			name = Stock_market_in_points
+			value = 4925
+		}
+
+	
+set_variable = {
+			name = var_7j_domestic_stock_market_full
+			value = 0.022
+		}
+
+		set_global_variable = {
+			name = Test_graph
+			value = 0.055
+		}
+
+
+		set_variable = {
+			name = var_30j_domestic_stock_market_full
+			value = -0.031
+		}
+	set_variable = {
+			name = var_1a_domestic_stock_market_full
+			value = 0.252
+		}
+	
+set_variable = {
+			name = pe_ratio_domestic_stock_market_full
+			value = 9.867
+		}
+	set_variable = {
+			name = world_rank_domestic_stock_market_full
+			value = 3
+		}
+
+
+
+
+		set_variable = {
+			name = Vix
+			value = 25.78
+		}
+
+		set_variable = {
+			name = Stock_market_variation_value_weekly
+			value = 16
+		}
+
+
+
+}
+
+}
